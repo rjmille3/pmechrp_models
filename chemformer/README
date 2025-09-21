@@ -1,0 +1,35 @@
+
+This folder contains the codes used for training the chemformer model. The data splits and model checkpoint files can be found here: https://deeprxn.ics.uci.edu/pmechdb/download
+
+This readme file contains instructions for running the Chemformer models.
+
+1. Set up conda environment
+
+conda create -n "chemformer_pmechrp" python=3.7.11
+
+conda activate chemformer_pmechrp
+
+pip install poetry==1.5
+
+navigate to the base chemformer directory and then run:
+
+pip install -e .
+
+install the remaining dependencies:
+
+pip install -r requirements.txt
+
+We use wandb to save model checkpoints and logs. Ensure WANDB is properly configured. The output directory can be configured as follows:
+
+export WANDB_DIR="[full_path_to_your_preferred_wandb_directory]"
+
+To train models run shell_scripts/fine_tune.sh
+
+To generate predictions, run shell_scripts/predict.sh
+
+The code is based on a 2023 version of the Chemformer respository. The code has been minorly modified to work with the PMechDB dataset.
+
+The models are trained using the USPTO_mixed pretraining checkpoint. This checkpoint was provided with the original Chemformer paper and does not share the same vocabulary with PMechDB. As a result, some simple code was added to "molbart/models/chemformer.py" which adjusts layer sizes and weights to account for the different vocabulary size.
+
+Additionally we added the "IntermediatesDataModule", which handles parsing of the PMechDB dataset and loading it into the model. This can be found in "molbart/modules/data/seq2seq.py".
+

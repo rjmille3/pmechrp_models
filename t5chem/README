@@ -1,0 +1,14 @@
+
+This folder contains the codes used for training the t5chem model. The data splits and model checkpoint files can be found here: https://deeprxn.ics.uci.edu/pmechdb/download
+
+1. To set up the environment, perform the following commands
+
+conda create -n t5chem_pmechrp python=3.8.18
+
+conda activate t5chem_pmechrp
+
+pip install -r requirements.txt
+
+Use scripts/run_training.sh to train the model.
+
+Use scripts/run_prediction.sh to generate predictions on the test set. Ensure that there is an empty line at the end of test.source and test.target, or the script will fail.

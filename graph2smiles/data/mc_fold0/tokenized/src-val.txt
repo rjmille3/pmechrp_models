@@ -1,0 +1,1337 @@
+C C O C ( = O ) C 1 ( c 2 c c c c c 2 S ( = O ) ( = O ) N 1 ) C ( = C ) C ( [NH+] ( c 3 c c c c c 3 ) S ( = O ) ( = O ) c 4 c c c ( c c 4 ) C ) O . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-]
+[B-] 1 ( O c 2 c c c c c 2 O 1 ) ( C ( = [C+] C C C C ) c 3 c c c c c 3 S C ) Cl
+C C ( = O ) O C ( C ) ( [O-] ) O N C ( = O ) c 1 c n c ( n ( c 1 = O ) C C ( O C ) O C ) c 2 c c c c c 2 . c 1 c c [nH+] c c 1
+[Li-2] 1 ( [N+] ( C C [N+] 1 ( C ) C ) ( C ) C ) C C ( C C = C ) C = C . C C ( C ) C = O
+C C C = C C ( = O ) O C . O [O-]
+C 1 C C C ( C C 1 ) ( C [N+] # N ) O . O . [Cl-]
+C C ( = O ) C c 1 c c c c c 1 . C C ( = C c 1 c c c c c 1 ) [O-]
+C [S+] 1 C C 1 . N
+C C N C ( C = C ) ( [O-] ) Cl
+C C [n+] 1 c ( c ( s c 1 C ( c 2 c c c ( c c 2 ) F ) O ) C C O ) C . C C O . C C ( C ) C ( = O ) C ( = C c 1 c c c c c 1 ) C ( = O ) O C . C ( C O ) N ( C C O ) C C O . [Br-]
+C C 1 C C ( C C C 1 O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) [O+] = C ( C ) C ) C C ( C ) C . C C ( C ) [O-]
+C C O C ( = C C # N ) [O-] . C n 1 c 2 c c c ( c c 2 c [s+] 1 ) Cl . c 1 c c [nH+] c c 1 . [I-]
+C C ( = O ) O C C 1 C ( C = C C ( O 1 ) C [CH+] C [Si-] ( C ) ( C ) ( C ) [O+] = C ( C ) O [Zr-] ( Cl ) ( Cl ) ( Cl ) Cl ) O C ( = O ) C
+c 1 c c c ( c ( c 1 ) C C = C C [O-] ) N . O S ( = O ) ( = O ) O
+C O . C O C = [O+] C . C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 C C C 4 = [OH+] ) C C = C . C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 C C C 4 = O ) C C = C
+C C ( = O ) O . C O c 1 c c c 2 c c ( c c c 2 c 1 ) C ( = O ) C C C ( c 3 c c c c c 3 ) ( [NH3+] ) [O-]
+C C [NH+] ( C C ) C C . C c 1 c c ( c ( c ( c 1 ) C ) S ( = O ) ( = O ) [O-] ) C . C C ( = O ) O N 1 C 2 ( C C C 1 ( C N = C ( C 2 ) O ) C ) C
+C C ( = [O+] C ) C . [F-]
+C C ( = O ) C C 1 C ( = [NH2+] ) C C C C 1 = O . C C ( = O ) [O-] . O
+C C 1 ( C C C C 2 3 C 1 C ( C c 4 c 2 c c c c 4 ) N C 3 ) C . C 1 C C ( = O ) N ( C 1 = O ) Cl
+C C 1 C C C C ( C ( = C 1 ) c 2 c c c c c 2 ) C . Br
+[Li+] . C C C C Br . C C ( C ) ( C ) O C ( = O ) c 1 c c c ( c c 1 ) C ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) [O-]
+C C N ( C C ) C C . c 1 c c c 2 c ( c 1 ) c ( c ( c ( [nH+] 2 ) Cl ) [N+] ( = O ) [O-] ) O P ( = O ) ( Cl ) Cl . [Cl-]
+C C = O . [CH2-] C # N
+C C [S+] ( C ) [CH2-]
+C = [NH2+] . O [SiH3]
+[B-] ( [O+] = C C ) ( F ) ( F ) F . O
+C C ( C ) C 1 [CH+] C ( = C O 1 ) C ( = O ) C . [F-]
+C C ( C ) C 1 C [Br+] 1 . O
+C C ( C ) ( C O ) [OH2+] . O
+C C ( = O ) C = C ( C c 1 c c c c c 1 ) O . [NH2-]
+C C C C O C C [O-] . C C C C Br
+C C ( = O ) N c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [N-] [N+] # N . c 1 c c c ( c c 1 ) C N 2 c 3 c c c c c 3 C ( C 2 = O ) O C ( = O ) [CH-] c 4 c c c c c 4 . C 1 C C C 2 = [NH+] C C C N 2 C C 1
+C [Si] ( C ) ( C ) C = C = C . I I
+c 1 c c c ( c c 1 ) C C ( = O ) C C ( O ) ( [O-] ) Cl
+C C C ( C ) ( C ) C 1 C = C C = C [CH+] 1 . [F-]
+C C C C ( C C # C C C ) C [N+] ( = C ) C c 1 c c c c c 1
+C C ( = O ) C . Cl
+[B-] ( [O+] ( C C C C ) C 1 C ( C ( O C = C 1 C c 2 c c ( c c c 2 O ) C ) C O C C C C ) O C C C C ) ( F ) ( F ) F . C C ( = O ) O
+C C ( C O ) [OH2+] . O
+C C C C 1 ( C ( O C 1 = O ) C C ) Cl . [Mg] ( Br ) Br
+C [CH+] C . c 1 c c c 2 c ( c 1 ) c c c c 2 C ( F ) ( F ) F
+[Li+] . C C ( C ( c 1 c c c c c 1 ) O ) C ( = O ) N 2 C ( C O C 2 = O ) C c 3 c c c c c 3 . O . O [O-]
+C [SH2+] . O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C 2 C C ( C 3 C 2 ( C = C 3 ) C ) ( C ) C . C C ( = O ) [O-]
+C C C = C C ( C ) [OH+] C C . O S ( = O ) ( = O ) [O-]
+[Li-] ( [NH+] ( C ( C ) C ) C ( C ) C ) O C 1 = C C C 2 ( C 3 C C c 4 c o c c 4 C 3 ( C C C 2 C 1 ( C ) C O [Si] ( C ) ( C ) C ( C ) ( C ) C ) C ) C . C [Si] ( C ) ( C ) Cl
+C O c 1 c c ( c c c 1 Br ) [N+] ( = O ) [O-] . Br Br
+C C ( = C ) [Mg] Br . C C ( = O ) Cl
+C [Si] ( C ) ( C ) O S ( = O ) ( = O ) C . C = O
+C C Br . C C ( = C C ( = O ) O C ) [O-]
+C C O C ( = O ) C 1 2 C C C ( C 1 ( C ) C ) C C 2 ( [NH2+] C c 3 c c c c c 3 ) O . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . c 1 c c n c c 1
+C C ( C ) C [Al] ( C C ( C ) C ) O . c 1 c c c ( c c 1 ) C C = C ( c 2 c c c c c 2 ) O . [OH3+]
+C C O . C 1 = C C ( = N C ( = [NH2+] ) C 1 = C Cl ) N . O . [OH-] . [Na+]
+C C C C C C 1 C C ( C ( C ( C 1 ) O S ( = O ) ( = O ) c 2 c c c ( c c 2 ) C ) O C ( = O ) C ) C C C
+c 1 c c c ( c ( c 1 ) N N = O ) [N+] # N . Br
+C C ( C ) ( C ) O C ( = [OH+] ) N C ( C c 1 c c c c c 1 ) C ( = O ) N C 2 C C C C 2 . C ( = O ) ( C ( F ) ( F ) F ) [O-] . [Cl-]
+c 1 c c c ( c c 1 ) C Cl . C 1 C N 2 C C N 1 C C 2
+C C C = C C ( C ) [OH2+] . O
+C O C 1 C ( C ( C 2 C ( O 1 ) C O C ( O 2 ) c 3 c c c c c 3 ) S c 4 c c c c c 4 ) O S ( = O ) ( = O ) C
+C C C ( = O ) Br . Br
+C C N . C [NH+] = C C = C
+C C C ( C ) ( O ) O . [OH3+]
+C C C C ( C ) O . C ( C Cl ) S C C Cl . O
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) C 2 C = C ( N ( C 2 ( c 3 c c c o 3 ) [OH2+] ) C C ( = O ) O ) c 4 c c c c 5 c 4 c c c c 5 . O
+C C C ( = O ) C C C 1 ( C C C C C 1 = O ) C . C C [O-]
+C C 1 C C ( C ( C = C 1 C O [Si] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) C ( C ) ( C ) C ) ( C ) C C C O [Si] ( C ) ( C ) C ( C ) ( C ) C ) ( C = [OH+] ) O . C C ( = O ) [O-] . c 1 c c c ( c c 1 ) S . [Na+]
+C C O C ( C ) ( O ) O . O S ( = O ) ( = O ) O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) N [NH2+] C 2 ( C C 3 C ( C C C 4 C 3 ( C C C ( C 4 ( C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) C ) C ( C 2 C ) C ) O . c 1 c c n c c 1
+c 1 c c c ( c c 1 ) C N 2 C ( = O ) c 3 c c c c c 3 C 2 ( O ) O . [OH3+]
+c 1 c c c ( c c 1 ) [N+] # N . c 1 c c [nH] c 1
+C C ( = O ) C C 1 C C C ( C 1 C ( = O ) C ) S c 2 c c c c c 2 . [OH-] . [K+]
+C C [OH+] C C = C O . O S ( = O ) ( = O ) [O-]
+C C C [O-] . [AlH3]
+c 1 c c c ( c c 1 ) P ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) ( O C c 4 c c o c 4 ) Br . C ( Br ) ( Br ) Br
+C ( C Cl ) O . O = S ( Cl ) Cl
+C C C 1 C C 2 C = C C 1 C 2 O S ( = O ) ( = O ) c 3 c c c ( c c 3 ) C
+C C C ( C ) [CH+] C C C ( C ) ( C ) c 1 c c c c c 1
+C C ( = C C O ) O . O S ( = O ) ( = O ) O
+c 1 c c o c 1 . O [S+] ( = O ) = O
+C C O C ( = O ) C 1 = C ( [O+] = C ( C 1 ) C ) C ( F ) ( F ) F . C c 1 c c c c c 1 . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . O
+C C N C ( = [OH+] ) C C C ( = O ) N C . O S ( = O ) ( = O ) [O-]
+C O . C ( C C [O-] ) C [O-]
+C C C ( [n+] 1 c c [nH] c 1 ) ( [O-] ) O c 2 c c c ( c c 2 ) [N+] ( = O ) [O-]
+C [OH+] C ( O C ) O C . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C C ( = C ) C O . O S ( = O ) ( = O ) O
+C [NH+] 1 C C C ( C C 1 ) ( c 2 c c c c c 2 ) C ( = N ) [OH+] C . [O-] S ( = O ) ( = O ) [O-]
+c 1 c c 2 c ( c c 1 Br ) C C C C 2 ( N 3 C C O C C 3 ) [OH+] [Ti-] ( Cl ) ( Cl ) ( Cl ) Cl . C 1 C O C C N 1
+B ( [O+] ( C ) C ( C C C ) O C ) ( F ) F . [F-]
+C c 1 c c 2 c ( c c 1 O C ) C C ( = [N+] 3 C C C C 3 ) C ( C 2 ) C . C 1 C C N C 1 . O
+C C # C C O [Si] ( C ) ( C ) C . O
+C C ( = O ) O . C C ( C ) ( C ) C 1 C C 2 C 3 4 C 1 5 C C 6 O C 5 O C 3 ( C C ( C 4 Br ) [O+] 6 C ) C ( = O ) O 2 . [Br-]
+C C C 1 C C ( = N O S ( = O ) ( = O ) C ) c 2 c 1 c c c c 2 . C C [NH+] ( C C ) C C . [Cl-]
+C [N+] ( = C ( O C ) O C ) C . O
+C Br . [OH-]
+[Li-] ( N ( C ( C ) C ) C ( C ) C ) [O+] = C ( C = C C C C Br ) O C
+C C ( = O ) C ( C [N+] 1 2 C C N ( C C 1 ) C C 2 ) C ( c 3 c c c c ( c 3 O ) O C ) [O-] . C 1 C N 2 C C N 1 C C 2
+B ( [O+] = C O C C C ) ( F ) F . [F-]
+C C C ( = O ) C . C 1 C C N C 1
+C C C ( C ) ( [OH2+] ) O
+C C ( = C C C C ( = C C O P 1 ( = O ) O [Mg] O P ( = O ) ( O 1 ) [O-] ) C ) C
+C O C ( C ( C ( C ( C O ) O ) O ) O ) [OH2+] . [Cl-]
+C C ( C ) C C ( C 1 C C C C C 1 ) O [Al-] ( [OH+] C ( C ) C ) ( O C ( C ) C ) O C ( C ) C . C C ( C ) [O-]
+[B-] ( C 1 C C C C C 1 ) ( O C 2 C C C C C 2 ) ( O C ( C ( C ) C ( = O ) C ( C ) C O C c 3 c c c c c 3 ) C ( = C C C ) C ) O O
+C C [OH+] C ( C ) C O . O S ( = O ) ( = O ) [O-]
+C C N C C . C C [NH+] ( C C ) C ( C = C ( C ) C ) C 1 = C ( C C C C 1 = O ) O
+C C ( = O ) C C ( C ) ( [NH2+] c 1 c c c c 2 c 1 n c [nH] 2 ) O . C C ( = O ) [O-]
+c 1 c c s c 1 . [N+] ( = O ) = O
+C C C N . c 1 c c ( c c c 1 C Br ) C # N
+C C = [NH2+] . [I-]
+C C ( C ) O . C C ( C ) [O-] . C C ( C ) O [Al-] ( O C 1 C C C C C 1 ) ( O C ( C ) C ) [O+] = C 2 C C C 3 ( C 4 C C C 5 ( C ( C 4 C C = C 3 C 2 ) C C C 5 ( C ( = O ) C ) O C ( = O ) C ) C ) C
+C C 1 C C = C C ( C 1 [N+] ( C ) ( C ) C ) C . [OH-]
+C C C ( [C+] ( O ) O C C N ) O . O
+C C 1 ( C 2 C 1 C ( C ( C 2 O S ( = O ) ( = O ) C ) ( C ) C ) ( O ) [O-] ) C
+C N = C O P ( = O ) ( Cl ) Cl
+C O [P+] ( O ) ( O ) O . [I-]
+C O c 1 c c c c ( c 1 C ( = O ) c 2 c ( c c ( c c 2 O C ) C ( = C ( Br ) Br ) [O-] ) O C ) C # N . O . [Na+] . [Br-] . Br Br
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C c 1 c c 2 n ( c ( = O ) c 1 C # N ) C C C 2 3 [OH+] C C O 3 . O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( = O ) C . c 1 c c n c c 1 . c 1 c ( c n ( n 1 ) C 2 C C C 3 ( C C 2 ) [OH+] C C O 3 ) I . O
+C C C C 1 C C ( C C C 1 O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) [O+] = C ( C ) C ) c 2 c c c c c 2 . C C ( C ) [O-]
+C C 1 ( C ( = O ) C C O 1 ) O C . O S ( = O ) ( = O ) O
+C C S C ( C ) ( O ) O C ( = O ) C = C
+C [O+] = C S
+C O c 1 c c c c ( c 1 ) C C N C ( C c 2 c c c ( c ( c 2 ) O ) O C ) ( O P ( = O ) ( Cl ) Cl ) Cl
+C [C+] 1 C = C C = C C 1 S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+B ( O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 = O ) O ) C ) ( Br ) Br . C Br . O . [OH-]
+C C ( C ( = O ) C ( Br ) ( Br ) Br ) Br . [OH-]
+C C C C C C C ( = C [Si] ( C ) ( C ) C ) [Si] ( C ) ( C ) C . C C ( = O ) O
+C C C 1 C C C C ( C 1 Cl ) C . C C ( C ) ( C ) [O-]
+C C ( C ) ( C ) C = C . O S ( = O ) ( = O ) O
+C C ( = O ) O C . O S ( = O ) ( = O ) O
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 = [NH+] N ) O ) C c 6 c c c c c 6 . C ( C O C C O ) O . O . [OH-]
+C C C C [N+] ( C C C C ) ( C C C C ) C C C C . C C O C ( C ) ( O ) [O-]
+C C [C+] 1 C C O C ( C 1 ) C . [O-] S ( = O ) ( = O ) F
+c 1 c c c ( c c 1 ) C 2 ( C C 3 = C ( O 2 ) C C C C 3 = O ) [OH2+] . O S ( = O ) ( = O ) [O-]
+C C C O C ( = O ) C C ( C ) C . [OH-]
+C C C ( C ) O C ( = O ) C ( C ) C . [OH-]
+C C C ( C ) ( C ) [OH+] C C . O S ( = O ) ( = O ) [O-]
+C C C ( C C 1 ( C C C C C 1 = C ) C C ( = O ) [O-] ) [O-] . [OH3+]
+C O [S+] ( C ) [O-]
+C C O C ( = O ) N N ( C ( = O ) O C C ) P ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) O C c 4 c c 5 c c ( c c ( c 5 c ( c 4 Br ) O C ) O C ) O C . C O c 1 c c 2 c c ( c ( c ( c 2 c ( c 1 ) O C ) O C ) C ( = O ) O ) O C c 3 c c c c c 3
+C C [OH+] C ( C ) ( C ) C O . O S ( = O ) ( = O ) [O-]
+c 1 c c c ( c c 1 ) C = [O+] [Zn-] ( Cl ) Cl
+C C [C+] ( C ) C C . C C O
+C C O . C C O C ( = O ) C 1 ( C ( C C C ( C 1 C C ( = O ) C ) ( C # [NH+] ) C # N ) C ) C ( = O ) O C C . [Cl-]
+C C C ( [N+] ( = O ) [O-] ) Br . [OH-]
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) N 2 C ( = O ) C C ( C 2 = O ) [P+] ( c 3 c c c c c 3 ) ( c 4 c c c c c 4 ) c 5 c c c c c 5
+[B-] ( O C ( = [O+] [Si] ( C ) ( C ) C ) C ) ( F ) ( F ) F . C C C ( = C ( C ) C ) C ( = O ) C
+C C ( = C ) [O-] . C O C ( = O ) C = C
+C O c 1 c c c 2 c ( c 1 O ) C 3 4 C C N ( C ( C 2 ) C 3 C C ( C ( = [OH+] ) C 4 ) O C ) C 5 C C C C C 5 . C O c 1 c c c 2 c ( c 1 O ) C 3 4 C C N ( C ( C 2 ) C 3 C C ( C ( = O ) C 4 ) O C ) C 5 C C C C C 5 . C S ( = O ) ( = O ) [O-]
+C C O . C C [O+] = C C
+C C 1 ( C C C C 1 ) C C [O-] . O
+C C 1 = C ( C C C 2 ( C 1 ( C C C 2 = O ) O ) C ) N C ( C ( C ) C ) C ( = O ) O . C C ( C ) C ( C ( = O ) O ) N . O
+[Li] C 1 2 C ( C C C 1 ( O 2 ) C ) O C . C C C C
+c 1 c c c 2 c ( c 1 ) C 3 ( C C [CH+] C C 3 ( N 2 ) c 4 c c c c c 4 Br ) O . C ( = O ) [O-]
+[Li+] . C S ( = O ) ( = O ) [O-] . C 1 C C C ( C C C C = C C 1 ) C = O . [AlH4-] . [AlH3]
+C C 1 ( C C 2 C 1 C C C ( = [OH+] ) C 3 C C C 2 C 3 ) C . C O . O
+C C ( C ) ( C ) O [K] . C S ( = O ) C . c 1 c c c ( c c 1 ) C ( = C Br ) c 2 c c c c c 2
+C C ( C ) [OH+] c 1 c c c c c 1 . O S ( = O ) ( = O ) [O-]
+C C 1 C C = C C ( C 1 ) [Sn] ( C ) ( C ) C . C C ( = O ) O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) n 2 c c ( c 3 c 2 c c c c 3 ) C = N N ( S ( = O ) ( = O ) c 4 c c c ( c c 4 ) C ) [K] . C C ( C ) ( C ) [OH+] [K]
+C [Si] ( C ) ( C ) C = C = C . C = [O+] [Ti-]
+C ( C = O ) O . O S ( = O ) ( = O ) O
+C c 1 c c c ( [nH] 1 ) c 2 c c ( c c ( c 2 ) C 3 ( C C = C ( [NH2+] 3 ) C ) [O-] ) C ( = O ) C C C ( = O ) C . C C ( = O ) O . C ( = O ) [O-] . O
+C 1 C C C ( = O ) C ( C 1 ) Cl . O [K]
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) C O C 2 C C C ( C C 2 ) ( O ) [OH+] C C O . C 1 C C O C 1 . O
+C C 1 O C C C ( O 1 ) ( [O-] ) O C
+C C ( = C ) N
+C C 1 C C ( C ( = C 1 ) c 2 c c c c c 2 ) C . Br
+C C ( = O ) [O-] . C O C ( = O ) C C ( = O ) O . c 1 c c c ( c c 1 ) C C ( N 2 C C C C C 2 ) [OH2+]
+C C [O-] . C C = C C ( C ) ( C ( C = C ) C ( = O ) C ) O
+C C ( = C O C ) C . O S ( = O ) ( = O ) O
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N C ( C 2 ) C 5 ( C C C 4 = N N ) O . O . [OH-] . [K+]
+C C C ( = C C ) [O-] . C C 1 C C C 2 ( C 1 ( C C ( = O ) C 2 C ) C ( = O ) O C ) O
+C # C C 1 ( C C C 2 C 1 O 2 ) O . c 1 c c c ( c c 1 ) C ( C ( F ) ( F ) F ) ( C ( F ) ( F ) F ) [O-] . c 1 c c c ( c c 1 ) C ( C ( F ) ( F ) F ) ( C ( F ) ( F ) F ) O [S+] ( c 2 c c c c c 2 ) c 3 c c c c c 3
+C C N ( C C ) C C . C C O . C c 1 c ( s c [n+] 1 C c 2 c c c ( c c 2 ) C C [n+] 3 c ( c ( s c 3 C ( c 4 c c c ( c c 4 ) F ) O ) C C O ) C ) C C O . c 1 c c c ( c c 1 ) C ( = O ) C = C c 2 c c c s 2 . [Br-]
+C C ( C ( = O ) O C ( = N C 1 C C C C C 1 ) N C 2 C C C C C 2 ) N C ( = O ) O C . c 1 c c c ( c c 1 ) N
+C C C C ( C ( C ) C C ) C ( C ) C ( C C ) C [O-] . C ( C = C Cl ) Cl
+C C [O-] . c 1 c c c ( c c 1 ) C C ( = O ) C C ( = O ) Cl
+C O [P+] ( C ) ( O ) O . [I-]
+C C ( O C ) F
+C C O C ( = O ) C 1 ( C ( C C C 2 ( C 1 C C ( = O ) C C 2 = O ) C # N ) C ) C ( = O ) O C C . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C O
+C C O C [O+] ( C ) [Si] ( C ) ( C ) C
+C [Si-] ( C ) ( C ) ( O S ( = O ) ( = O ) C ) F
+C C ( C ( C ) Br ) [O-]
+C C O C 1 ( C C ( C ( C O 1 ) ( C ) C ) O ) O . [OH3+]
+C ( C ( N C ( = C ( [N+] ( = O ) [O-] ) [N+] ( = O ) [O-] ) N C ( = O ) O ) ( O ) O ) ( [N+] ( = O ) [O-] ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) O
+[BH3-] C # N . C C C C C C ( C C C 1 C C C C 1 ) C ( = O ) C C C C . C C C ( C 1 C C C C C 1 ) [NH2+] C C . C C C ( C 1 C C C C C 1 ) N C C . [Na+]
+C C = [O+] C . [Cl-]
+C C ( = O ) C . [CH2-] C # N
+C C ( C ( = C ) C = O ) O C ( C ) O . C N ( C ) C
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 = C C C ( N 1 c 2 c c c c ( c 2 ) [N+] ( = O ) [O-] ) ( C ) [OH2+] . O
+[Li] O C ( C C C = O ) ( c 1 c c c c c 1 ) O C ( = O ) C
+C C O . c 1 c c c 2 c ( c 1 ) C ( = O ) O I 2 ( = [OH+] ) O
+C 1 C ( [OH+] 1 ) C C O . C 1 C ( O 1 ) C C O
+[Li] [O+] = C ( C ) C ( C ) c 1 c c c c c 1 . [AlH4-]
+C C C C C C 1 C C ( C ( C ( C 1 ) O S ( = O ) ( = O ) c 2 c c c ( c c 2 ) C ) O C ( = O ) C ) C C ( C ) C
+C C ( C ) ( [CH-] [N+] ( = O ) [O-] ) O
+c 1 c c c ( c c 1 ) C C = C C [O-] . C ( = O ) ( C ( F ) ( F ) F ) O
+C C [NH+] ( C C ) C C . C C ( = O ) O C ( C ) ( [O-] ) O C ( = O ) C c 1 c c ( c ( c ( c 1 ) O C ) O C ) O C . C O c 1 c c c ( c c 1 O ) C = O
+C C ( = O ) N ( C C O [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) F ) C C 1 2 C C C 3 4 C 5 C C C ( C C 5 C ( C C 3 ( C 1 = C C ( = O ) C 2 = O ) O 4 ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C . C N ( C ) S ( = [N+] ( C ) C ) N ( C ) C . C [Si] ( C ) ( C ) F
+C C ( C ) O C 1 = C ( C ( C 1 = O ) ( [C+] = C ( [Si-] ( C ) ( C ) ( C ) [O+] = C N ( C ) C ) I ) O ) O C ( C ) C . [N+] ( = O ) ( [O-] ) [O-]
+C C ( C ) ( C ) [Si] ( C ) ( C ) O C C C 1 C ( C = C C 2 C 1 N ( C C 2 ) C ( = O ) O C ) O C ( C ) ( N ( C ) C ) O C . C O
+C 1 C C [OH+] C ( C 1 ) O . O S ( = O ) ( = O ) [O-]
+C C ( C ) C 1 C C 2 C C 3 C C 2 C 1 C C 3 ( C ) [NH+] = C O . C C ( = O ) O . O S ( = O ) ( = O ) [O-] . [Na+]
+C [Si-] ( C ) ( C ) ( C [C+] = C ) F
+C C ( C ) O . C C ( C ) O [Al-] ( O C 1 C C C 2 ( C 3 C C C 4 ( C ( C 3 C C = C 2 C 1 ) C C C 4 ( C ( = O ) C ) O C ( = O ) C ) C ) C ) ( O C ( C ) C ) O C ( C ) C
+C C N C ( C ) ( O ) O C ( = O ) C
+[Li+] . C C ( C ) C . C C ( C ) ( C ) [Si-] 1 ( C 2 ( C C ( O 1 ) C O C c 3 c c c c c 3 ) S C C C S 2 ) ( C ) C
+c 1 c c c ( c c 1 ) C 2 ( C C 3 = C ( O 2 ) C C C C 3 = O ) O . O S ( = O ) ( = O ) O
+C C = O . C N C
+C C ( c 1 c c c c c 1 ) O C ( C C c 2 c c c c c 2 ) [O+] ( [Si] ( C ) ( C ) C ) [Si] ( C ) ( C ) C . C [Si] ( C ) ( C ) O C ( = C ) c 1 c c c c c 1 . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) [O-]
+B ( F ) ( F ) F . C 1 C C C ( C C 1 ) C C = O
+C O c 1 c c c c ( c 1 ) C O [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) c 4 c c c c c 4 . C 1 C C ( = O ) N C 1 = O . [Br-]
+C [O+] = C N
+[B-] ( [O+] ( C ) c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 = O ) O ) C C C C C C ) ( Br ) ( Br ) Br
+C C = [N+] ( C ) c 1 c c c c c 1 . C C ( = O ) [O-] . O
+[Li] c 1 c c c c c 1 . C C O C ( = O ) C C C ( = O ) c 1 c c c c c 1
+C 1 C O C ( [OH+] 1 ) ( O ) O
+[B-] ( [O+] = C ) ( F ) ( F ) F . O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C . C N ( C ) c 1 c c n c c 1
+C C O [S+] ( C ) [CH2-] . C C ( = O ) O
+c 1 c c c ( c c 1 ) C ( C C ( = O ) c 2 c c c c c 2 ) [O-] . O . [Na+]
+C C ( C ( = O ) N C ( C c 1 c c c c c 1 ) C ( = O ) O C c 2 c c c ( c c 2 ) O C ) [NH2+] C ( [O-] ) ( O C C 3 c 4 c c c c c 4 - c 5 c 3 c c c c 5 ) O N 6 C ( = O ) C C C 6 = O . C ( = O ) ( [O-] ) [O-]
+C C Cl . [Al] ( Cl ) ( Cl ) Cl
+C C N ( C C ) c 1 c c c 2 c c ( o c 2 c 1 ) C ( = O ) c 3 c c c ( c c 3 ) N 4 C C [NH+] ( C C 4 ) C C ( = O ) c 5 c c c ( c c 5 ) F . C ( = O ) ( [O-] ) [O-] . [K+] . [Br-]
+C C [O-] . C C = C C ( = O ) C
+C C C ( C C C 1 ( C ( = O ) C C C C 1 = O ) C ) ( N C ( C c 2 c c c c c 2 ) C ( = O ) O ) [OH2+] . C C 1 ( C 2 C C C 1 ( C ( = O ) C 2 ) C S ( = O ) ( = O ) [O-] ) C . c 1 c c c ( c c 1 ) C C ( C ( = O ) [O-] ) [NH3+]
+[BH-] ( O C ( = O ) C ) ( O C ( = O ) C ) O C ( = O ) C . C C N ( C C ) C C . C C ( = O ) [O-] . C O c 1 c c ( c c c 1 [N+] ( = O ) [O-] ) N 2 C C C ( = [N+] 3 C C C C ( C 3 ) O ) C C 2 . [Na]
+C C N 1 C ( C C 2 ( C 1 N c 3 c 2 c c c c 3 ) C 4 5 C C ( N ( C 4 N c 6 c 5 c c c c 6 ) C C ) C = O ) C O [I+] 7 ( c 8 c c c c c 8 C ( = O ) O 7 ) O C ( = O ) C . C C ( = O ) O . C C ( = O ) [O-] . C C ( = O ) O I 1 c 2 c c c c c 2 C ( = O ) O 1
+C C 1 = C C C ( = [NH+] 1 ) c 2 c c c c c 2 . C C ( = O ) [O-] . O
+[B-] ( F ) ( F ) ( F ) F . C C ( = O ) [O-] . C N ( C ) C ( = [N+] ( C ) C ) n 1 c 2 c c c c c 2 [n+] ( n 1 ) [O-]
+C = N . [CuH2]
+[Li] c 1 c c c c c 1 . C C ( = O ) C C C = O
+[CH2+] N
+C C O S ( C ) ( C ) Cl
+C 1 C 2 C = C C ( C 1 ( C N = N O ) O ) O 2 . [OH3+] . O S ( = O ) ( = O ) [O-] . [Na+]
+C c 1 c c c ( c c 1 ) C ( C ( C ) ( c 2 c c c c ( c 2 ) C 3 C C C C C 3 ) O ) [OH2+] . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C . C ( C O ) N
+C 1 C C C ( C C 1 ) ( C N = N [OH2+] ) O . O . [Cl-]
+[Li] [O+] ( C C ) [Si-] ( c 1 c c c 2 c ( c 1 ) c c n 2 C ) ( O C C ) ( O C C ) O C C . C C C C Br
+[BH3-] C # N . C C C 1 2 C C C 3 = [NH+] c 4 c c c c c 4 C 3 5 C 1 N ( C C 5 ) C C = C 2 . C C ( = O ) [O-] . [Na+]
+C C O C ( = O ) C = C = C . c 1 c c c ( c c 1 ) P ( c 2 c c c c c 2 ) c 3 c c c c c 3
+C C C C C C C C O . C C C C C C C C O C ( = [OH+] ) c 1 c c c ( c ( c 1 ) O ) O . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C 1 C C O C 1 . O
+C C C C ( C ( C C ) C C ( = O ) N ( C ) C C ) N = N [OH2+]
+C O . C O C ( c 1 c c s c 1 Br ) ( [OH2+] ) O . O S ( = O ) ( = O ) [O-]
+C C 1 C 2 C ( C C ( C ( C 2 ( C = C C 1 = O ) C ) C O C O C ) [O-] ) O S ( = O ) ( = O ) C . C C ( C ) ( C ) [OH+] [K]
+B 1 ( O C ( C ( O 1 ) ( C ) C ) ( C ) C ) c 2 c c ( c ( c c 2 C = C ( C ( = O ) S C C ) C ( = O ) S C C ) O C ) O . O . [OH-] . O O
+C 1 C C ( = O ) C = C 1 O . C ( = O ) ( C ( = O ) Cl ) Cl
+C O . c 1 c c ( c c 2 c 1 c c [nH] 2 ) C ( = O ) O . O S ( = O ) ( = O ) O
+C C [NH+] ( C C ) C C . C N 1 C 2 C [C+] ( C C C 2 ( C C 1 = O ) c 3 c c c ( c ( c 3 ) O C ) O C ) C [Si] ( C ) ( C ) C . C S ( = O ) ( = O ) [O-] . [Cl-]
+C C N C C C ( = [OH+] ) O C . O S ( = O ) ( = O ) [O-]
+C O [P+] ( C ) ( C ) O . [Br-]
+C C [O-] . C 1 C = C C = C 1
+C C 1 = C C C ( [NH2+] 1 ) ( c 2 c c c c c 2 ) O . C C ( = O ) [O-] . O
+C C ( C C = O ) ( [O-] ) Cl
+C C C ( C C ) ( C ( C ) C ) N C . C I
+C C ( C ) C C 1 C C C ( C ( C 1 ) c 2 c c c c c 2 ) O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) [O+] = C ( C ) C . C C ( C ) [O-]
+c 1 c c c ( c c 1 ) C ( = O ) C Cl . C 1 C C N C C 1
+C c 1 c c c ( c c 1 ) N ( C ) C . c 1 c c c ( c c 1 ) [N+] # N
+C ( C C Br ) C Br . [OH-]
+C N C ( = O ) C ( C C S C ) N C ( = O ) O C [c-] 1 c 2 c c c c c 2 c 3 c 1 c c c c 3 . C N ( C ) C = O . C 1 C C [NH2+] C C 1
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 ( [NH2+] N ) [O-] ) O ) C c 6 c c c c c 6 . C ( C O C C O ) O . O
+c 1 c c c 2 c c ( c c c 2 c 1 ) [N+] ( = O ) [O-] . [N+] ( = O ) = O
+C [SH+] Cl . [OH-]
+C C O C ( = O ) N [N-] C ( = O ) O C C . C C ( C ) ( C ) O C ( = O ) N 1 C C c 2 c 1 c c c 3 c 2 c c ( [nH] 3 ) C ( = O ) O . c 1 c c c ( c c 1 ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) O C C c 4 c c c ( c c 4 ) N ( = O ) = O
+C [Si] ( C ) ( C ) Cl . C S ( = O ) ( = O ) [O-]
+C c 1 c n ( c ( = O ) [nH] c 1 = O ) C 2 C C ( C ( O 2 ) C [OH+] C ( c 3 c c c c c 3 ) ( c 4 c c c ( c c 4 ) O C ) c 5 c c c ( c c 5 ) O C ) O . c 1 c c n c c 1 . [Cl-]
+C C ( [OH2+] ) O . O
+C C ( C ) C c 1 c c c ( c c 1 ) C ( C ( C ) ( c 2 c c c c ( c 2 ) C C ( C ) C ) O ) [OH2+] . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+C C [Si-] ( C C ) ( C C ) ( C [C+] 1 C C ( C C 1 = C ) ( C ( = O ) O C ) C ( = O ) O C ) O C ( = O ) C ( F ) ( F ) F
+C C = C [CH+] C . O P ( = O ) ( O ) [O-]
+C C C ( C C # C C C ( C ) C ) C [N+] ( = C ) C c 1 c c c c c 1
+C C N ( C ( C ) C ) C ( C ) C . C C 1 C C 2 C ( C 1 O C c 3 c c c c c 3 ) C C 4 ( C 2 ( C 5 C = C C ( C 5 C C 4 [OH+] S ( = O ) ( = O ) C ) ( C ) C ) O ) C . [Cl-]
+C N C . [Cu] ( I ) I
+[B-] ( F ) ( F ) ( F ) F . C C [NH+] ( C C ) C C . C = C ( C C 1 ( C = C C ( = O ) C = C 1 ) C C C C = O ) Br . [c-] 1 n 2 c ( n [n+] 1 c 3 c ( c ( c ( c ( c 3 F ) F ) F ) F ) F ) C C C 2
+C C C ( C ( C ) C = O ) [O-] . C C O
+[Li] O C ( = C C ( C Br ) S C ( C ) ( C ) C ) O C
+C C 1 2 C C C ( C C 1 C C C 2 = O ) ( O ) O C C O . C ( = O ) ( C ( = O ) O ) O
+C C 1 2 C C C ( C C 1 C C C 3 C 2 C C C 4 ( C 3 C C C 4 = [OH+] ) C ) O . C S ( = O ) ( = O ) [O-] . C ( C O ) O
+c 1 c c c ( c ( c 1 ) C ( = [OH+] ) c 2 c c c c n 2 ) N C ( = O ) C N . O . [Cl-]
+C C O C ( = O ) C 1 ( C O C 2 = C 1 C ( = O ) C C ( C 2 ) ( C ) C ) [OH2+] . C c 1 c c c c c 1 . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-]
+C C ( C ) C C ( C ) ( C ( = O ) C 1 C C C c 2 c c c c c 2 C 1 = O ) O P ( c 3 c c c c c 3 ) ( c 4 c c c c c 4 ) ( c 5 c c c c c 5 ) [O-] . O
+C C C O . C C c 1 c c c ( c c 1 C 2 C C C C C 2 ) S C C ( C ) O S ( = O ) ( = O ) c 3 c c c ( c c 3 ) C . C C N C C ( C ) C
+[B-] 1 ( O C ( C ( O 1 ) ( C ) C ) ( C ) C ) ( C C = C C C C C = [O+] C ) O C ( = O ) C ( F ) ( F ) F . C O
+c 1 c c c ( c c 1 ) C N 2 C ( = [OH+] ) c 3 c c c c c 3 C 2 = O . O
+C P ( C ) C . C [P+] ( C ) ( C ) C ( Br ) ( Br ) Br
+C C # C C C ( C ) C [N+] ( = C ) C c 1 c c c c c 1
+C C ( C ) C c 1 c c c c ( c 1 ) C ( C ) ( C ( c 2 c c c c c 2 ) [OH2+] ) O . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+c 1 c c c ( c ( c 1 ) N ) Br . Br Br
+C C [Sn] ( C C ) ( C C ) C C = C . c 1 c c c ( c c 1 ) C = O . [Cl-] . Cl [Zn] Cl
+C c 1 c [nH] c 2 c 1 c c c c 2 . C C 1 C = [NH+] c 2 c 1 c c c c 2
+C C = [O+] C . C N
+C C C Br . c 1 c c c 2 c ( c 1 ) C ( = N C 2 = O ) [O-]
+C [Mg] I . C [P+] ( C ) ( [Mg] I ) Cl
+C C C ( = O ) O [C+] 1 C = C C = C C 1 [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C C ( C ( = O ) C ) O [Si] ( C ) ( C ) C . C N ( C ) C
+C C N ( C C ) C ( C ) ( C # C C ) O . [OH3+]
+C N ( C ) C ( N ( C ) C ) [OH2+] . [Cl-]
+C C O C ( = O ) N = N C ( = O ) O C C . C C P ( C C ) C C
+C O . C [OH+] P ( Cl ) ( Cl ) Cl
+C C ( C ) C 1 [CH+] C ( = C O 1 ) [N+] ( = O ) [O-] . [F-]
+C C O C ( C C # N ) ( N C ) O . O S ( = O ) ( = O ) O
+C C ( = O ) O P ( N = [N+] = [N-] ) ( O ) ( O C ) O C
+C C O C C = C O . O S ( = O ) ( = O ) O
+C C C ( = O ) N c 1 c c c c c 1 . O [S+] ( = O ) = O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 ( C C C C [OH+] 1 ) c 2 c c c c c 2
+C C ( = O ) Cl . O S ( = O ) ( = O ) O
+[Li] c 1 c c c c c 1 . C C O C ( = O ) C C C ( = O ) N ( C ) C
+C C ( C ) C C ( = O ) O c 1 c c c c c 1 . [OH-]
+C C [O-] . C C ( = O ) N C
+C [Si] ( C ) ( C ) C C [OH2+]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C 2 C C C 3 ( C 4 C C C 5 ( C ( C C C 5 C 4 C C = C 3 C 2 ) C ) C ) C . C C ( = O ) [O-] . C O . [K+]
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 ( [NH2+] N ) [O-] ) O ) C C = C . C ( C O C C O ) O . O
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) C 2 = C C C ( [NH+] 2 C C ( = O ) O ) ( c 3 c c c o 3 ) O . O
+C C ( = O ) C C ( = O ) O C 1 ( C = C C ( = O ) C = C 1 ) C # C c 2 c c c c c 2 . C N ( C ) c 1 c c n c c 1
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C O P ( O C ) O C . C = C 1 C = C C = C C 1 = [NH+] c 2 c ( c c c c 2 Cl ) Cl
+c 1 c c c 2 c c ( c c c 2 c 1 ) C ( F ) ( F ) F . Br Br
+C C C ( C ) ( C ( C ) ( C C ) O C C ) [O-] . [OH3+]
+C C N 1 C ( C C 2 ( C 1 N c 3 c 2 c c c c 3 ) C 4 5 C C ( N ( C 4 N c 6 c 5 c c c c 6 ) C C ) C O ) C O . C C ( = O ) [O-] . C C ( = O ) O [I+] 1 ( c 2 c c c c c 2 C ( = O ) O 1 ) O C ( = O ) C
+C C [OH+] c 1 c c c c c 1 . [Br-]
+c 1 c c c ( c c 1 ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) Br . c 1 c o c c 1 C [O-] . C ( Br ) ( Br ) Br
+C C C ( = [OH+] ) C . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C ( C ( C O ) O ) O
+c 1 c c c ( c c 1 ) C N 2 C C C 3 ( C ( C 2 ) C C ( = [O+] 3 ) c 4 c c c c c 4 ) O . O . [Cl-]
+C = C C ( = O ) N . C = C C ( = O ) N C C C ( = N ) [O-]
+[Li-] 1 [N+] ( C C [N+] 1 ( C ) C ) ( C ) C . [CH2-] C ( C C = C ) C = C
+C C [NH+] ( C C ) C C . C C 1 = C ( S C ( = C ( c 2 c c c c c 2 ) O ) N 1 C c 3 c c c c c 3 ) C C O . C C ( = O ) O C C ( = O ) C = C . [Cl-]
+C C O . c 1 c c c ( c c 1 ) C 2 = N C C [NH2+] C 2 ( c 3 c c c c c 3 ) [O-] . C ( C N ) N . O
+C C ( C ) C C ( c 1 c c c c c 1 ) O [Al-] ( [OH+] C ( C ) C ) ( O C ( C ) C ) O C ( C ) C . C C ( C ) [O-]
+C = C c 1 c c c 2 c ( c 1 ) O C C C 2 = [N+] 3 C C O C C 3 . C 1 C O C C N 1 . O [Ti-] ( Cl ) ( Cl ) ( Cl ) Cl
+C C [NH+] ( C C ) C C . c 1 c c c ( c c 1 ) c 2 c c 3 n ( n 2 ) C C N C 3 ( C C 4 C C C C C 4 ) [O-]
+C O . C = [N+] ( C C C C # C C C C c 1 c c c c ( c 1 ) C 2 C C C C 2 ) C c 3 c c c c c 3 . [N-] = [N+] = [N-] . O . [Na+]
+C C C C C C C # C . C C ( C ) ( C ) O [K] . C 1 C C C ( = O ) C C 1
+C 1 = C C ( = O ) C ( = O ) C = C 1 C C ( C ( = O ) [O-] ) N . O
+C C ( = C ) C ( C ) ( O C ( = O ) C ) O [Mg] Br
+C C ( = O ) C C ( = O ) O C ( C ) ( C ) C . C C ( C ) ( C ) O [K] . C = C C C Br
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . c 1 c c [nH+] c c 1 . C 1 C C C ( = O ) C ( C 1 ) O . C ( C O ) O
+C C 1 C C C C ( C ( = C 1 ) c 2 c c c c c 2 ) C . Cl
+[Li+] . C C ( C ) ( C ) [I-] C 1 = C C C C C 1
+[B-] ( O ) ( F ) ( F ) F . C C O C C . c 1 c c c ( c c 1 ) C ( C O ) ( C O ) c 2 c c c c c 2 . c 1 c c c ( c c 1 ) C ( C O ) ( C [O+] = C 2 C C ( = O ) C = C 2 ) c 3 c c c c c 3
+C C C ( = O ) N [C+] 1 C = C C ( C = C 1 ) C ( C ) C . [F-]
+C C C C 1 C C ( C ( C ( C 1 ) O S ( = O ) ( = O ) c 2 c c c ( c c 2 ) C ) O C ( = O ) C ) C C ( C ) C
+[Li] [O+] = C ( C 1 2 c 3 c c c c c 3 S ( = O ) ( = O ) N 1 C ( C 2 = C ) N ( c 4 c c c c c 4 ) S ( = O ) ( = O ) c 5 c c c ( c c 5 ) C ) O C C . [AlH4-]
+[BH3-] C # N . C C C C C ( = O ) C C C C 1 C C C C 1 . C C C ( C 1 C C C C C 1 ) [NH2+] C C . C C C ( C 1 C C C C C 1 ) N C C . [Na+]
+C C C ( = O ) C . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C ( C ( C O ) O ) O
+C C ( C ( = O ) N C c 1 c c c c c 1 ) N C ( = [OH+] ) O C ( C ) ( C ) C . C ( = O ) ( C ( F ) ( F ) F ) [O-] . [Cl-]
+C C ( = C O C ) C . Br
+B ( [O+] = C ( C ) O C C C ) ( F ) F . [F-]
+C S ( = O ) C . C 1 C C 1 C = O
+C C ( C ) ( C ( c 1 c c c c c 1 ) Br ) [OH2+] . O
+C C ( N ) ( N ) [OH2+] . [Cl-]
+C 1 = C C ( [CH+] C ( = C 1 ) C # N ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C C C ( C ) [OH2+] . O
+C C [NH+] ( C C ) C C . C C 1 = C ( S C ( = C ( C C C C C = C ) O ) N 1 C c 2 c c c c c 2 ) C C O . C C ( C ) C 1 C ( = C ) C ( = O ) C ( = C 1 C C C = C ) O C ( = O ) c 2 c c c c c 2 . [Cl-]
+C 1 = C N C ( [CH+] 1 ) Br . [Br-]
+C C [Si] 1 ( C ( C ( C C ( O 1 ) c 2 c c c c c 2 ) O [Si] ( C ) ( C ) C ) [CH+] C [Si] ( C ) ( C ) C ) C C . C C [Si] ( C C ) ( C = C C [Si] ( C ) ( C ) C ) O C ( C C = O ) c 1 c c c c c 1
+C N C ( N C ) [OH2+] . [Cl-]
+C C N ( C C ) C C . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) Cl . c 1 c ( c ( c c 2 c 1 O C O 2 ) I ) C C [NH3+] . [Cl-]
+C C N ( C C ) c 1 c c c 2 c c ( o c 2 c 1 ) C ( = O ) c 3 c c c ( c c 3 ) N 4 C C N C C 4 . c 1 c c ( c c c 1 C ( = O ) C Br ) F . C ( = O ) ( [O-] ) [O-] . [K+]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 2 C C C 3 c 4 c c c ( c c 4 C C C 3 C 1 5 C C C 2 ( C ( C 5 ) [OH2+] ) O ) O C
+C n 1 c 2 c c c c c 2 c 3 c 1 c c c ( c 3 ) O C = [OH+] . C O . O
+C [Si] ( C ) ( C ) C C # C . c 1 c c c ( c c 1 ) [N+] 2 = C C C C 3 ( C 2 = O ) C C C C 3 = O
+C C O . C C ( = [OH+] ) C = C
+[B-] ( [O+] ( C ) c 1 c c c c ( c 1 C ) C C C ) ( Br ) ( Br ) Br
+C C ( C ) C C ( = O ) O C ( C ) C . [OH-]
+C C [NH+] = C C . O
+C C ( = C C C C C = C ( C ) C ) C . Br
+C C ( C ) [O-] . C C ( C ) O [Al-] ( O C 1 C C C ( C C 1 ) c 2 c c c c c 2 ) ( O C ( C ) C ) [O+] = C ( C ) C
+C C ( C C O ) Cl . O = S ( Cl ) Cl
+C = C N 1 C C C C C 1 . c 1 c c c ( c c 1 ) C Br
+C C C 1 C C C C ( C 1 O P ( = O ) ( Cl ) Cl ) C . c 1 c c n c c 1
+C C C C N . C I
+C = C O c 1 c c c c c 1 . F
+C ( C [O-] ) C = C C ( = O ) O . [K+]
+C C [N+] ( C ) ( C ) C . [OH-]
+c 1 c c c ( c c 1 ) [N+] # N . c 1 c c c ( c c 1 ) O
+C C ( C ) ( C ) [Si] ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) O C C = N C ( C C # N ) C c 3 c [nH] c 4 c 3 c c c c 4 . c 1 c c c 2 c ( c 1 ) c ( c [nH] 2 ) C C ( C C # N ) [NH3+] . C ( = O ) ( C ( F ) ( F ) F ) O . O
+C C ( C ) C = C . Br
+C [CH+] C . c 1 c c s c 1
+C C # C . O S ( = O ) ( = O ) O
+C c 1 c c c c c 1 . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 = C C C ( [NH+] 1 c 2 c c c c ( c 2 ) S ( = O ) ( = O ) N ) ( c 3 c c ( c c c 3 O C c 4 c c c c c 4 ) Cl ) O . O
+[Li] [OH+] c 1 c c c c c 1
+[Li] c 1 c c c c c 1 . C O C ( = O ) C 1 C C C ( = O ) C C 1
+C O c 1 c c ( c c c 1 O ) C C ( C = C c 2 c c c ( c ( c 2 ) O C ) [O-] ) C ( = O ) O [Na] . C = O . O
+C C N ( C C ) C C . C C ( C ) ( C ) C = N O . C 1 C C ( = O ) N ( C 1 = O ) Cl
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C C C 2 C C = C C 2 C C ( C ) C
+C C O C ( = O ) C ( C C ( = O ) c 1 c c c c c 1 ) C ( = O ) C . C C ( = O ) O . N
+C C 1 = C C ( C C 1 c 2 c c c c c 2 ) c 3 c c c c c 3 . Br
+C C C C C ( = O ) c 1 c c ( c c c 1 O ) Br . c 1 c c ( c c c 1 C ( N 2 C C C C 2 c 3 [nH] n n n 3 ) [OH2+] ) [N+] ( = O ) [O-] . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C O [C+] 1 C = C c 2 c c c c c 2 C 1 [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C C [NH+] ( C C ) C C . C c 1 c ( s c ( [n+] 1 C c 2 c c c c c 2 ) C ( C C C ( = O ) C ) ( c 3 c c c c c 3 ) [O-] ) C C O . [Cl-]
+[Li-] ( [NH+] ( [Si] ( C ) ( C ) C ) [Si] ( C ) ( C ) C ) O C 1 = C C C 2 C ( C C 3 C ( O 2 ) ( C C ( C ( O 3 ) C C C C ) C C C ) C ) O C 1 C O [Si] ( C ) ( C ) C ( C ) ( C ) C . C [Si] ( C ) ( C ) Cl
+C C C ( C ) O S ( = O ) ( c 1 c c c ( c c 1 ) C ) ( [O-] ) Cl
+C [As+] ( C ) ( C ) C = C . O [Na]
+C C = C . F
+C C C 1 ( C ( O 1 ) C ) C . [OH3+]
+[Li] O C ( C C C ) C ( C ) ( C = N C ( C ) ( C ) C ) [Si] ( C C ) ( C C ) C C . C ( = O ) ( C ( F ) ( F ) F ) O . O
+[C-] # N . c 1 c [nH] c ( = [OH+] ) n c 1 N . N
+C C S C C = C N C . O S ( = O ) ( = O ) O
+C C [N+] ( C C ) ( C C ) C C . C C 1 ( C C C C 2 ( C 1 C ( C = C 3 C 2 ( C ( O C 3 ) O [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) F ) O ) O [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) F ) C ) C . O
+[Li] C # C . C C 1 C C = C 2 C ( C C C C 2 ( C 1 = O ) C ) ( C ) C
+C C C C C C C 1 C C 2 ( C 3 C c 4 c c c ( c 5 c 4 C 2 ( C C [N+] 3 ( C ) C ( = [N-] ) Br ) C ( C 1 = O ) O 5 ) O C ( = O ) C ) O C ( = O ) C
+C C ( = O ) O C C C ( = O ) [O-] . [OH3+]
+C C C C ( = C C ( = [OH+] ) C = C ( C ) C ) O . O
+[Li-] ( C C C C ) [O+] ( C C ) C ( C ) n 1 c c n c 1
+C [Si] ( C ) ( C ) C = C = C . C = [O+] [Ti]
+C C 1 ( O C ( C ( C ( = O ) O 1 ) N C ( = O ) c 2 c c c c c 2 ) c 3 c ( c c c c 3 O C ) O ) [O-] . C ( = O ) ( O ) O [K] . [K+]
+C O c 1 c c ( c c c 1 O ) C C 2 C ( C O C 2 ( [O-] ) [OH+] [Na] ) C ( c 3 c c c ( c ( c 3 ) O C ) O ) O . O [Na]
+C C [OH+] C ( C C ( = O ) O C C ) ( O ) O
+C S C ( [OH2+] ) S C
+C [C+] ( C ) C . C O
+C [Si] ( C ) ( C ) C = C = C . C = [O+] [Cu]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( C O ) O C ( c 1 c c c ( c c 1 ) [N+] ( = O ) [O-] ) [OH2+] . c 1 c c c c c 1
+c 1 c c c ( c c 1 ) C ( Cl ) ( Cl ) Cl . O [S+] ( = O ) = O
+[Li] c 1 c c c c c 1 C ( C ( C ) ( C ) C = C 2 S C C C S 2 ) O [Li] . C C C C Br
+c 1 c c c ( c c 1 ) [CH+] c 2 c c s c 2 C C N ( C C O ) C # N . [Br-]
+C C ( C ) ( C ) O C ( = O ) N C C C C C C O . c 1 c c c ( c c 1 ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) Br . [C-] ( Br ) ( Br ) Br
+C S C . C 1 C C ( = O ) N ( C 1 = O ) Cl
+C C ( = [NH2+] ) C C C ( = O ) C C c 1 c c c c c 1 . C O . N . [OH-]
+C O c 1 c c c o 1 . O [S+] ( = O ) = O
+C C 1 2 C C C ( = C ( C 1 ( C C C 2 = O ) O ) C C c 3 c c c c ( c 3 ) O C ) [O-]
+C 1 C O 1 . Br
+[B-] ( [O+] ( C C ) C 1 C C C ( = O ) N 1 ) ( F ) ( F ) F . C [Si] ( C ) ( C ) C C # C c 1 c c c c c 1
+B ( C = C c 1 c c c c c 1 ) ( O ) O . C = C C N . C = C C [NH+] = C C ( C C c 1 c c c c c 1 ) O . O
+C C O . C C O C ( = [OH+] ) C c 1 c c ( c c ( c 1 ) F ) F . O . O S ( = O ) ( = O ) [O-]
+C N C ( = O ) C ( C c 1 c c c ( c c 1 ) O ) N C ( = O ) O C [c-] 2 c 3 c c c c c 3 c 4 c 2 c c c c 4 . C N ( C ) C = O . C 1 C C [NH2+] C C 1
+C C ( = O ) O C ( = O ) C C C ( = O ) Cl . C [O-]
+C C 1 ( C C ( C C ( = C ) C C ( = [OH+] ) C 1 ) O ) C . C ( = O ) ( C ( = O ) [O-] ) O
+C C ( C ) [N-] C ( C ) C . C C ( = O ) O
+C C ( [OH2+] ) O C
+C 1 = C C ( C = C [C-] 1 [N+] ( = O ) [O-] ) ( O ) I
+[B-] ( [O+] ( C ) c 1 c c ( c c c 1 C ) C C C ) ( Br ) ( Br ) Br
+C # C [C+] 1 C = C C ( C = C 1 ) S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C C ( = [O+] C ) O C . C N C . [Cl-]
+C N C . C O C = [O+] C . [Cl-]
+C [Si] ( C ) ( C ) C 1 C C C 2 C 1 [OH+] 2 . c 1 c c ( c c ( c 1 ) Cl ) C ( = O ) [O-]
+C c 1 c c ( c ( c c 1 O C ) C ( = O ) C ) O C C ( = O ) O . C C ( = O ) [O-] . C C ( = O ) O C ( = O ) C . [Na+]
+[Li+] . C C ( = O ) O C 1 C C ( O C ( = C 1 ) [O-] ) C C O [Si] ( C ) ( C ) C ( C ) ( C ) C . C O
+C [C+] 1 C = C c 2 c c c c c 2 C 1 [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C C ( = O ) C c 1 c c c c n 1 . [CH2-] c 1 c c c c n 1
+C = C C = [OH+] . [Br-]
+C C C C Br . C ( C [O-] ) [O-]
+[B-] ( O C ( C ) ( C ) C ) ( F ) ( F ) F . C C # N . c 1 c c c ( c c 1 ) C # C c 2 c c c c c 2 N . N # [O+]
+C [OH2+] . C O C ( c 1 c c c ( c c 1 ) C = C ) ( O ) O . O S ( = O ) ( = O ) [O-]
+[HH] . C C O C ( = O ) C ( = C ( c 1 c c c c c 1 ) c 2 c c c c c 2 ) C C ( = O ) O C . C [O-] . c 1 c ( c c ( c c 1 C ( F ) ( F ) F ) C ( F ) ( F ) F ) C = O . [Na+]
+C C = C N ( C ) C . [OH3+]
+c 1 c c [nH] c 1 . C 1 C = C [NH+] = C 1 . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C C ( C ) [N-] C ( C ) C . C ( C [O-] ) C Br
+C C ( C ) C ( O ) [OH+] C
+C C O . C C 1 ( C C [C+] ( C = C 1 O ) O ) C
+C C ( = O ) N C C ( = O ) O C ( C ) ( [O-] ) O C ( = O ) C
+[HH] . C C 1 C ( [Si-] ( O 1 ) ( C ) ( C ) C ) C . [K+]
+C C ( C ) [O-] . C C ( = C ( c 1 c c c c c 1 ) Cl ) C ( = O ) O C
+C C ( C ) [N-] C ( C ) C . c 1 c c c ( c c 1 ) C C ( = C C ( = O ) Cl ) O
+C C C C C = C ( C = C ( C C C C ) [O-] ) [P+] ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . C C [OH2+]
+C C ( = O ) O C ( = O ) C C C ( N C ) ( [O-] ) Cl
+C C ( C ) c 1 c c c c ( c 1 n 2 c c [n+] ( c 2 ) c 3 c ( c c c c 3 C ( C ) C ) C ( C ) C ) C ( C ) C . C C ( C ) ( C ) [O-]
+c 1 c c ( c c c 1 C = C C ( = O ) c 2 c c c ( c c 2 ) N 3 C C [NH+] ( C C 3 ) S ( = O ) ( c 4 c c c ( c c 4 ) Cl ) ( [O-] ) Cl ) Cl . C ( = O ) ( [O-] ) [O-] . [K+]
+C [P+] ( [Mg] Cl ) ( Cl ) Cl
+C C C C ( = O ) C = C ( C = C ( C ) C ) O . [OH3+]
+[Li-] ( [NH+] ( C ( C ) C ) C ( C ) C ) O C ( = C C C 1 2 C 3 C C C C 3 4 C C C 5 C 4 N C 1 C ( C C C 2 5 C ) C ( C ) C ) O C . C C 1 2 C C C ( O 1 ) C ( C O 2 ) ( C ) C ( = O ) Cl
+C O . C [OH+] P ( O C ) ( Br ) Br
+C C = C C ( = O ) C . [NH2-]
+C C C c 1 c c c [n+] ( c 1 ) C 2 C C ( C ( O 2 ) C O C 3 C C C C C 3 ) O
+C C C C C C C C [OH2+] . C C C C C C C C O C ( C C C ) ( O ) O . O S ( = O ) ( = O ) [O-]
+C C O . C C O P ( = O ) ( C ( C ) C ( = O ) C C 1 C C C C 1 2 [OH+] C C O 2 ) O C C . O . [Cl-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C 2 C C 3 c 4 c c c c c 4 C 2 C 3 5 C C 5 . O
+C C C ( = C ( C ) C C ) C . Br
+C C [N+] ( = C C ) C C . C N ( C ) C = C
+C C = [OH+] . O S ( = O ) ( = O ) [O-]
+C C 1 C ( [Br+] 1 ) ( C ) C . [Br-]
+C 1 C [CH+] C 1 . O S ( = O ) ( = O ) [O-]
+C C C C C C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( = O ) C C C 3 ( C 1 C 5 ) O ) O C . C ( C O C C O ) O . N N . O
+C C C C C ( C # C C ( = O ) C C C C ) O . C C [OH2+] . c 1 c c c ( c c 1 ) P ( c 2 c c c c c 2 ) c 3 c c c c c 3
+C C [Al-] ( [O+] ( C 1 2 C C C C ( C 1 ) C ( = C ) C 2 ) [Si] ( C ) ( C ) C ) ( Cl ) Cl . [Cl-]
+C C O C ( = O ) N N ( C ( = [OH+] ) O C C ) P ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) O C ( C ) C . C = C C O c 1 c ( c c c ( c 1 C ( = O ) [O-] ) C O c 2 c c c ( c c 2 ) c 3 c c c ( c c 3 ) C C ( = O ) O C C = C ) C ( F ) ( F ) F
+[B-] ( [O+] ( C ) c 1 c ( c c c c 1 C C C ) C ) ( Br ) ( Br ) Br
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 = C C C ( N 1 c 2 c c c c ( c 2 ) [N+] ( = O ) [O-] ) ( C ) O . [OH3+]
+C 1 = C C ( [CH+] N = C 1 ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+O . O [P+] ( O ) ( O ) Cl
+c 1 c c c ( c c 1 ) C ( = [OH+] ) C C 2 C ( = O ) C C C C 2 = O . O S ( = O ) ( = O ) [O-]
+C O [CH+] S
+C [Mg-] ( P ( C ) ( Cl ) ( Cl ) Cl ) I
+C C ( C ( = O ) C ) O C . C N ( C ) C
+C C 1 C 2 C ( C O 1 ) O P ( O 2 ) ( O ) ( [O-] ) O C C 3 C C C O 3
+C = C ( C C C Br ) [O-]
+C C ( = O ) C C C ( C ) ( [NH2+] c 1 c c c c c 1 Br ) O . C C ( = O ) [O-]
+C O C ( C 1 ( C ( O 1 ) C ( = O ) c 2 c c c c c 2 ) c 3 c c c c c 3 ) ( O ) [O-] . [K+]
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) S ( = O ) C C N 2 C C C 3 C 2 C 4 c 5 c c c c c 5 [NH+] = C 4 C C 3 . N . O
+C C ( = C ) N 1 C C C C 1 . C C ( = [N+] 1 C C C C 1 ) C C ( = O ) C
+C [CH+] C ( C ) [Si-] ( C ) ( C ) ( C ) O C ( = O ) C ( F ) ( F ) F . C ( = O ) ( C ( F ) ( F ) F ) O
+C C O C ( C C O [Si] ( C ) ( C ) C ) ( [OH2+] ) O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( C ) ( C ( C ) ( C ) [OH+] C ( c 1 c c c ( c c 1 ) [N+] ( = O ) [O-] ) O ) O
+C C C C ( C ) C ( C ) C O . C = [O+] C C C 1 C C C C 1 . [Cl-]
+C C O C ( = O ) C C ( C ) ( [O-] ) O C C
+C C 1 C C ( C ( = C 1 ) c 2 c c c c c 2 ) c 3 c c c c c 3 . Cl
+[Li-] ( C 1 ( S C C C S 1 ) C = C ( C ) C ) [O+] = C c 2 c c c c c 2 Br
+C C [O-] . C = C C ( = O ) O
+[Li-] ( [NH+] ( C ( C ) C ) C ( C ) C ) [O+] = C ( C ( C C 1 2 C 3 C C C C 3 4 C C C 5 C 4 N C 1 C ( C C C 2 5 C ) C ( C ) C ) C ( = O ) C 6 ( C O C 7 ( C C C 6 O 7 ) C ) C ) O C . [Cl-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C O C ( = O ) N 1 C C C C ( = [OH+] ) C 1 c 2 c c c c c 2 . O
+C C C ( C ) ( C C ) [OH2+] . O
+C [Si] ( C ) ( C ) [O+] = C . C S ( = O ) ( = O ) [O-]
+C C ( C ) C ( C ) ( C C = N C ) Br
+C C ( C ) [NH2+] C . [I-]
+C C O C ( = O ) N [N-] C ( = O ) O C C . C C 1 ( C C 2 C 1 C C C 3 ( C C 2 ( C C C 3 O [P+] ( c 4 c c c c c 4 ) ( c 5 c c c c c 5 ) c 6 c c c c c 6 ) C ) O C ) C
+C C = [NH+] C . [I-]
+C C N C C = C ( N C C ) O . O S ( = O ) ( = O ) O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C c 1 c ( c 2 c ( c ( c 1 O ) C ) C C C ( O 2 ) ( C ) C ( [OH2+] ) ( O ) O C ) C . C O
+C [S+] ( C ) [O-] . O = S ( = O ) = O
+C C C C C c 1 c c c ( c c 1 ) C ( C ( C ) ( c 2 c c c c ( c 2 ) C C ) O ) [OH2+] . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+C C ( = O ) O C C 1 C ( C ( C = C O 1 ) O C ( = O ) C ) O C ( = O ) C . C [Si] ( C ) ( C ) C = C = C . C [Si] ( C ) ( C ) O S ( = O ) ( = O ) C ( F ) ( F ) F
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( C ) C C C C 1 C C C 2 C 1 ( C C C 3 C 2 C C C 4 = C C ( C C C 3 4 C ) ( [NH+] 5 C C C C 5 ) [O-] ) C . c 1 c c [nH+] c c 1
+C C ( = [O+] C C O [Si] ( C ) ( C ) C ) C
+C C O . C C ( C ) C ( = O ) C C C ( = C ) [O-] . O . [OH2+] [Na]
+C C C 1 ( C ( O 1 ) C ) C . O S ( = O ) ( = O ) O
+C n 1 c 2 c c c c c 2 c 3 c 1 c c c ( c 3 ) C = [OH+] . C O . O O
+C [P+] ( C ) ( C ) O . O
+C C O . C [S+] ( C ) Cl
+[B-] ( [O+] ( C C ) [Si-] ( C ) ( C ) ( C ) C 1 C C ( C ( [C+] 1 C C 2 C ( = C C C ( O 2 ) C ( C ) O C O C ) C ) ( C ) C O [Si] ( C ) ( C ) C ( C ) ( C ) C ) C ( C ) C ) ( F ) ( F ) F . C C O C C
+C C C ( C C C 1 ( C ( = O ) C C C C 1 = O ) C ) ( [NH2+] C ( C c 2 c c c c c 2 ) C ( = O ) O ) [O-] . C C 1 ( C 2 C C C 1 ( C ( = O ) C 2 ) C S ( = O ) ( = O ) [O-] ) C . c 1 c c c ( c c 1 ) C C ( C ( = O ) O ) [NH3+]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C C ( = O ) C . C C 1 ( C O C 2 ( C C 3 C C ( C C 3 C 2 ) O C ) O C 1 ) C . O
+C # C c 1 c c c c c 1 . O S ( = O ) ( = O ) O
+[BH-] ( O C ( = O ) C ) ( O C ( = O ) C ) O C ( = O ) C . C C ( = O ) O . c 1 c c ( c c c 1 N 2 C C N ( C C 2 ) C 3 ( C C 4 C C ( C 4 ) C 3 ) O ) [N+] ( = O ) [O-] . [Na+]
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 = [NH+] N ) O ) C C 6 C C C 6 . C ( C O C C O ) O . O . [OH-]
+B ( C C C C ) ( O C C C C ) O C ( c 1 c c c c c 1 ) C ( C ) C ( = O ) N 2 C ( C O C 2 = O ) C c 3 c c c c c 3 . O . O O
+C C N ( C C ) C C . C C ( = O ) O C ( C C 1 C C C C C 1 ) ( [n+] 2 c c c ( c c 2 ) N ( C ) C ) [O-] . C C ( C ) ( C ) O
+C C C C N ( C C C C ) C C C C . C C C C [N+] ( C C C C ) ( C C C C ) C C C C . C C ( C C C 1 C C C C 1 ) [NH2+] C ( = O ) [O-] . C [Si] ( C ) ( C ) F . C = C
+C C C C C C C C C C C C C C C C C Br . C C ( C ) ( C ) [O-] . [K+]
+C C ( = [OH+] ) C C C C ( = C ) O
+C C C ( = O ) O C ( C C ) ( N C ( C C 1 C C C C C 1 ) C ( = O ) [O-] ) [O-] . c 1 c c [nH+] c c 1
+C C C ( C ) C ( C ( = [OH+] ) O C ) [NH3+] . C O . O . [Cl-]
+C C ( = O ) O C C ( = O ) [O-] . [OH3+]
+C C C ( C ) O C ( C ) ( O ) [O-]
+C C C 1 ( c 2 c c 3 n ( c ( = O ) c 2 C O C 1 = O ) C C C 3 = [O+] C C O ) O . C 1 C C O C 1 . C ( = O ) ( C ( F ) ( F ) F ) [O-] . O
+C O . C [OH+] C ( = N ) C C = C . [Cl-]
+C P ( Cl ) Cl . [Mg+] Br
+B ( Br ) ( Br ) Br . C C C C C C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( = O ) C C C 3 ( C 1 C 5 ) O ) O C
+c 1 c c c ( c c 1 ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) Br . c 1 c c ( c c c 1 C [O-] ) [N+] ( = O ) [O-] . C 1 C C ( = O ) N C 1 = O
+C [Si] ( C ) ( C ) C [C+] = C . [F-]
+[HH] . C C O . C O . C O C ( = C 1 C ( O C ( = O ) C 1 = C ( c 2 c c c c c 2 ) c 3 c c c c c 3 ) c 4 c c ( c c ( c 4 ) C ( F ) ( F ) F ) C ( F ) ( F ) F ) [O-] . [Na+]
+C C ( C ) C 1 C = C C = C ( [C+] 1 O C ) Br . [F-]
+[Li+] . [BH-] ( C C ) ( C C ) C C . C C C C ( = O ) C C C . [AlH4-]
+C C N 1 C ( = C ( S C 1 = C ( c 2 c c c ( c c 2 ) F ) O ) C C O ) C . C C [NH+] ( C C ) C C . C C ( C ) C ( = O ) C ( = C c 1 c c c c c 1 ) C ( = O ) N c 2 c c c c c 2 . [Br-]
+C C ( C ) C 1 [CH+] C = C c 2 c 1 c c c c 2 C # N . [F-]
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) C O C ( = O ) N 2 C C C ( C C 2 ) C 3 = C C ( C ( [NH2+] 3 ) ( c 4 c c c ( c c 4 ) F ) O ) c 5 c c n c c 5 . O
+C 1 C C ( = O ) C C 1 [O-] . [OH3+]
+C C C ( C ) ( N 1 C C C C 1 ) [O-] . O S ( = O ) ( = O ) O
+C # C C c 1 c c c c c 1 . O [S+] ( = O ) = O
+[B-] ( F ) ( F ) ( F ) F . C C = C C ( c 1 n 2 c ( n [n+] 1 c 3 c ( c ( c ( c ( c 3 F ) F ) F ) F ) F ) C O C 4 C 2 c 5 c c c c c 5 C 4 ) ( C ( c 6 c c c c c 6 ) C ( = C ( c 7 c c c c c 7 ) [O-] ) C ( = O ) c 8 c c c c c 8 ) O . C 1 C C C 2 = [NH+] C C C N 2 C C 1
+C C [NH+] ( C C ) C C . C c 1 c ( s c ( [n+] 1 C c 2 c c c c c 2 ) C ( c 3 c c c s 3 ) [O-] ) C C O . C C ( C ) O . c 1 c c ( s c 1 ) C ( = O ) C = C c 2 c c c 3 c ( c 2 ) O C O 3 . [Cl-]
+B ( O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 = O ) O ) c 6 c c c c c 6 ) ( Br ) Br . C Br . O . [OH-]
+C C ( = C ) N C
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [n+] 2 c c c ( c c 2 ) N ( C ) C . C C 1 ( C C ( C 2 ( C c 3 c o c c 3 C = C 2 C 1 ) O ) O ) C . c 1 c c n c c 1 . [Cl-]
+C C C C C C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( C C C 3 ( C 1 C 5 ) O ) N = N ) O C . [OH-] . [K+]
+C O . C [Si] ( C ) ( C ) O S ( = O ) ( = O ) C
+C C = [O+] C . C N C
+[B-] ( O C ) ( F ) ( F ) F . C C ( = [O+] C ) C
+C C ( C ) ( C [NH3+] ) O . C C ( C ) ( C N C 1 ( c 2 c c c c c 2 N = C ( C 1 = [N+] ( [O-] ) [O-] ) Cl ) Cl ) O
+C ( C = [OH+] ) O . O S ( = O ) ( = O ) [O-]
+C # C C c 1 c c c c c 1 N . N # [O+]
+[B-] ( [O+] ( C C ) C 1 C ( = C C C ( O 1 ) C ( C ) O C O C ) C ) ( F ) ( F ) F . C C O C C . C C ( C ) C 1 C C ( C ( = C ) C 1 ( C ) C O [Si] ( C ) ( C ) C ( C ) ( C ) C ) [Si] ( C ) ( C ) C
+C C C ( = O ) N c 1 c c c c c 1 . Br Br
+C C N ( C C ) C ( C ) ( O ) [OH+] C C
+C C N C C . C C ( = O ) Cl
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . c 1 c c c c c 1 . c 1 c c ( c c ( c 1 ) Cl ) C ( [OH2+] ) O C C O
+C C ( C ) C C # C C C ( C ) C [N+] ( = C ) C c 1 c c c c c 1
+C [Si-] ( C ) ( C ) ( O S ( = O ) ( = O ) C ) I
+C [NH+] ( C ) C 1 = C C = C C ( [CH+] 1 ) S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C c 1 c c c ( c c 1 ) C 2 C C 3 ( C ( C C C 3 = O ) C 4 C 2 = C 5 C C C ( = [O+] C ( = O ) C ) C = C 5 C C 4 ) C . [Br-]
+C C [N+] ( C C ) ( C C ) C C . C C 1 ( C C C C 2 ( C 1 C ( C = C 3 C 2 ( C ( O C 3 ) O ) O ) O [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) F ) C ) C . C C ( C ) ( C ) [Si] ( C ) ( C ) F . O . [OH-]
+C [C+] 1 C C C 2 C ( C C C C 2 ( C 1 C C C ( = O ) C ) C ) ( C ) C . O . [I-]
+C O c 1 c c c c ( c 1 ) C C N C ( = [O+] P ( = O ) ( Cl ) Cl ) C c 2 c c c ( c ( c 2 ) O ) O C . [Cl-]
+C [Si] ( C ) ( C ) Cl . [I-]
+C C = [O+] C . [Br-]
+C C ( c 1 c c c c ( c 1 ) C 2 C C C C C 2 ) ( C ( c 3 c c c c c 3 ) [OH2+] ) O . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+C N . C N C ( = O ) Cl
+C C ( C ) ( O ) [OH+] C C O . O S ( = O ) ( = O ) [O-]
+[Li] [P+] ( Cl ) ( Cl ) Cl
+C C ( C ) C 1 C [Br+] 1 . [Br-]
+C C O [P+] ( C ) ( C ) C . C C ( = O ) [O-]
+C C O C ( = O ) C C C ( C ) ( [OH2+] ) O C C
+C C C ( C ( = O ) c 1 c c c c c 1 ) C ( = O ) [O-] . C C O C ( = O ) N N ( C ( = [OH+] ) O C C ) P ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) O C c 4 c c c 5 c c c c c 5 c 4 . C ( C C = C ( F ) F ) C C ( = O ) [O-]
+C C N ( C C ) C C . C C O . C C = C C = C C C C C ( C ) C = O . c 1 c c c ( c c 1 ) c 2 c [nH] c ( = O ) c c 2 O
+C C C 1 = C C 2 ( C C 2 ) C = C C 1 = [O+] C . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C ( = O ) O
+C C ( c 1 c c c c ( c 1 ) C 2 C C C C C 2 ) ( C ( c 3 c c c ( c c 3 ) C 4 C C C C C 4 ) [OH2+] ) O . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+C C ( C ) [N-] C ( C ) C . C C ( C Br ) O
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 N = N ) O ) C C 6 C C 6 . [OH-] . [K+]
+C [N+] ( = C O ) C . C O . [Cl-]
+C C C ( C ) ( N 1 C C C C 1 ) O . [OH3+]
+C C ( C ( = O ) N C ) N . C C ( C ( [O-] ) ( O C ( = N C 1 C C C C C 1 ) N C 2 C C C C C 2 ) O n 3 c 4 c c c c c 4 n n 3 ) N C ( = O ) O C
+C C ( = O ) C C C 1 C C C C C 1 = O . [OH-]
+C C O . C C [O+] = C C C C C C C C ( = O ) C
+C C = C ( C ) [O-] . c 1 c c c ( c c 1 ) C Br
+C C ( = O ) [O-] . C O c 1 c c c 2 c c ( c c c 2 c 1 ) C ( = O ) C C C ( c 3 c c c c c 3 ) ( [NH3+] ) O
+C C ( C ) O [Si] ( C ) ( C ) C . C [Si] ( C ) ( C ) C C = C . C [Si] ( C ) ( C ) O S ( = O ) ( = O ) C ( F ) ( F ) F . c 1 c c c ( c c 1 ) C C C = O
+C C ( C ) [OH+] [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) [O+] = C N ( C ) C . c 1 c n c [nH] 1 . [Cl-]
+c 1 c c c ( c c 1 ) C = C C ( = O ) O [Na] . O [O-]
+[HH] . C C C 1 C C C = C ( C ( = O ) C 1 ) C ( = O ) O C . C C ( = O ) C = C . C [O-] . [Na+]
+C C [n+] 1 c ( c ( s c 1 C ( C C = C ( C ) [O-] ) ( c 2 c c ( c ( c ( c 2 ) O C ) O C ) O C ) O ) C C O ) C . C C [NH+] ( C C ) C C . C C O . [Br-]
+C O S ( = N ) C
+C C 1 ( C C C C 2 ( C 1 C ( C = C ( C 2 ( C O ) O ) C O [Si] ( C ) ( C ) C ( C ) ( C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) C ) C . C [S+] ( C ) [O-] . c 1 c c n c c 1 . C 1 C C C ( C C 1 ) [NH+] = C = N C 2 C C C C C 2 . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C C ( = O ) C . C N . Cl
+C O . c 1 c c ( c c c 1 C ( = O ) C C 2 C C C C C 2 ( [NH3+] ) [O-] ) Cl . N
+C ( [OH2+] ) ( O ) ( O ) O
+C C ( C C O C ( C ) ( [O-] ) O C ( = O ) C ) O S ( = O ) ( = O ) C ( F ) ( F ) F
+C C C 1 C C = C ( C 1 = O ) C ( = O ) C . c 1 c c c ( c c 1 ) [S-]
+C C O C ( = O ) C C C ( = O ) N ( C ) C . C N ( C ) C ( = O ) C C = C ( [O-] ) O C
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C C ( = O ) C C C ( C ) ( N c 1 c c c c ( c 1 ) [N+] ( = O ) [O-] ) O
+C C = C C [OH2+]
+C C [O-] . C C O C ( = O ) C C C C C C ( = O ) O C C
+C O C ( = O ) O C . [OH-]
+C C O [S+] ( C ) [CH2-] . c 1 c c [nH+] c c 1
+c 1 c c c ( c c 1 ) C C ( = O ) C C ( = O ) Cl . [NH2-]
+C C = C N ( C ) C . O S ( = O ) ( = O ) O
+C C O C ( C ) ( C ) O . O S ( = O ) ( = O ) O
+C C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( = O ) C C C 3 ( C 1 C 5 ) O ) O C . C ( C O C C O ) O . N N . O
+C C ( = O ) O C ( = O ) C . c 1 c c n c c 1
+C C N ( C C ) C C . C C ( = O ) C
+[B-] ( F ) ( F ) ( F ) F . C C ( [O-] ) ( O C ( = [N+] ( C ) C ) N ( C ) C ) O n 1 c 2 c c c c c 2 n n 1
+C C ( = O ) O . C C ( = O ) [O-] . C C ( = O ) O I 1 c 2 c c c c c 2 C ( = O ) O 1 . C C ( = O ) O [I+] 1 ( c 2 c c c c c 2 C ( = O ) O 1 ) O C 3 C C C 4 5 C C 3 C C 4 C C C 6 C 5 ( C C C ( = O ) C 6 ( C ) C ) C
+C C ( C ( = O ) O C ( = N C 1 C C C C C 1 ) N C 2 C C C C C 2 ) N C ( = O ) O C 3 c 4 c c c c c 4 - c 5 c 3 c c c c 5 . C O c 1 c c c ( c c 1 ) C O C ( = O ) C ( C c 2 c c c c c 2 ) N
+C C ( c 1 c c c c c 1 ) O C ( C C c 2 c c c c c 2 ) C C ( = [O+] [Si] ( C ) ( C ) C ) c 3 c c c c c 3 . C [Si] ( C ) ( C ) O [Si] ( C ) ( C ) C . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) [O-]
+C 1 C C 2 C C 1 [CH+] O 2 . O
+C O C C = C . [OH3+]
+C C O C ( C C C ( = O ) N ( C ) C ) ( C ( C C ( = O ) N ( C ) C ) C ( = O ) O C ) [O-]
+[Li] C ( = C = C ) O C . C C ( C ) C C ( C = O ) N ( C c 1 c c c c c 1 ) C ( = O ) O C ( C ) ( C ) C
+C C [O-] . c 1 c c c ( c c 1 ) C C ( = C C ( = O ) O ) O
+C ( C O ) C ( [O-] ) ( O S ( = O ) Cl ) Cl
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C ( C ) C C O [Si] ( C ) ( C ) C . [F-]
+C C O . O = P ( Cl ) ( Cl ) Cl
+C C ( C ) ( [OH2+] ) O C
+C C ( = [C+] C C ( C C c 1 c c c c c 1 ) O [Ti] ( Cl ) ( Cl ) Cl ) [Si-] ( C ) ( C ) ( C ) Cl
+C [CH+] C C O C . [Br-]
+C C ( C ) C c 1 c c c [n+] ( c 1 ) C 2 C C ( C ( O 2 ) C O C ) O
+C C C = C C ( = O ) C . O [O-]
+C O C ( C C 1 O C C O 1 ) [O-]
+C C ( C ) ( C ) [Si] ( C ) ( C ) O C C C 1 C ( C = C C 2 C 1 N ( C C 2 ) C ( = O ) O C ) [OH+] C ( C ) ( N ( C ) C ) O C . C [O-]
+c 1 c c c ( c c 1 ) C O C C 2 ( C C C ( = C 2 Br ) O ) Br . c 1 c c [nH+] c c 1
+C C O C ( = O ) [CH-] C ( = C ) [P+] ( C 1 C C C C C 1 ) ( C 2 C C C C C 2 ) C 3 C C C C C 3
+[Li+] . C C C C C C C # C C 1 C ( C C C O 1 ) [I-] C ( C ) C C
+C [NH3+] . C N C ( = O ) C C 1 ( C C C ( = O ) C = C 1 ) c 2 c c c ( c ( c 2 ) O C ) O C . [OH-]
+C C ( [O-] ) ( O S ( = O ) Cl ) Cl
+C C ( = O ) C C C = O . C [O-]
+C O C = N . [Cu] ( Br ) Br
+C C N ( C C ) C ( = O ) C = C . [C-] # N
+C C C ( C ) [C+] ( C ) C C . C C O
+C C C O S ( = O ) ( = O ) C . C C [O-]
+C C 1 = C C C ( N 1 C C O C C O ) ( C ) [OH2+] . C C ( = O ) [O-] . c 1 c c c c c 1 . O
+C C C 1 C C = C C ( = O ) C 1 . c 1 c c c ( c c 1 ) [S-]
+C C [O-] . C C ( = O ) c 1 c c c c c 1 F
+c 1 c c c ( c c 1 ) C ( = O ) N [NH+] = C c 2 c c c ( c c 2 ) Br . C ( = O ) ( C ( F ) ( F ) F ) [O-] . O
+C C ( C ) C = [OH+] . O S ( = O ) ( = O ) [O-]
+C C 1 ( C C [C+] 2 C 1 C = C C = C 2 ) C . O . [O-] S ( = O ) ( = O ) F
+c 1 c c c ( c c 1 ) C C ( = [OH+] ) O C 2 C C C C C 2 . C 1 C C C ( C C 1 ) O . O . O S ( = O ) ( = O ) [O-]
+C ( C O ) C O . O = P ( Cl ) ( Cl ) Cl
+C C O C C C ( = [OH+] ) C . O S ( = O ) ( = O ) [O-]
+C 1 = C [C+] ( C = C C 1 Br ) O . [Br-]
+C C 1 ( O C C ( = O ) O 1 ) [O-]
+C C ( = O ) [O-] . C N ( C ) [Si] ( C ) ( C ) C
+C C 1 C C C ( C ( = C 1 ) C ) c 2 c c c c c 2 . Br
+C = C C C O c 1 c c c c c 1 . F
+C C ( c 1 c c c ( c c 1 ) O C ) C ( = [O+] C ) O C . C S ( = O ) ( = O ) [O-] . O
+C C C ( C C C N C ( = O ) C Cl ) ( C C C ( = O ) C c 1 c c c c c 1 N C ( = O ) O C ( C ) ( C ) C ) C = O . C ( = O ) ( C ( F ) ( F ) F ) O
+C O [Ti] ( Cl ) ( Cl ) ( Cl ) Cl . C [Si] ( C ) ( C ) C [C+] = C
+C O c 1 c c c c 2 c 1 n ( c 3 c 2 c c c c 3 ) C ( C O ) c 4 c c c c c 4 . c 1 c c n c c 1 . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) O S ( = O ) ( = O ) C ( F ) ( F ) F
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . c 1 c c c c c 1 . c 1 c c c ( c c 1 ) C O . c 1 c c c ( c c 1 ) C O C ( C 2 C C ( C [NH2+] 2 ) O ) ( [OH2+] ) O . O S ( = O ) ( = O ) [O-]
+C C C C C C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( = O ) C C C 3 C 1 C 5 ) O C . C C C C C C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( = C C C 3 C 1 C 5 ) [OH+] C ) O C
+C C ( = [OH+] ) C . C C ( = O ) [O-] . C C ( = O ) O C C 1 C ( C ( C ( C ( O 1 ) O C C = C ) O C ( = O ) C ) O ) O . O
+C [Si] ( C ) ( C ) Cl . c 1 c c c ( c c 1 ) O
+C [O+] ( C ) [Si-] ( C ) ( C ) ( C ) F
+C C C C C C C C C C C C O c 1 c c c ( c c 1 ) C ( = O ) O . C C O C ( = O ) N N ( C ( = O ) O C C ) P ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) O C 4 C C C 5 ( C ( C 4 ) C C C 6 C 5 C C C 7 ( C 6 C C C 7 C ( C ) C C C C ( C ) C ) C ) C
+[B-] ( O C ) ( F ) ( F ) F . C C O C C . C O c 1 c c c c 2 c 1 c ( c c ( c 2 O C ) C C ( C C O C c 3 c c c c c 3 ) O ) O C . C [O+] = C
+C C C C 1 C ( C ( C ( C ( C 1 C ( C ) C C ) O ) C ) C C ) C C . C N ( C C Cl ) C C Cl
+C C O C ( = O ) C C ( C ) ( N C ) [OH2+]
+C ( = [NH2+] ) N . O
+c 1 c c s c 1 . Br Br
+C C C = O . c 1 c c c ( c c 1 ) [Mg] Br
+C C C C [N+] ( C C C C ) ( C C C C ) C C C C . C C 1 ( N ( C ( C O 1 ) C ( c 2 n c c s 2 ) [O-] ) C ( = O ) O C ( C ) ( C ) C ) C . C [Si] ( C ) ( C ) F
+B ( O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N C ( C 2 ) C 5 ( C C C 4 = O ) O ) ( Br ) Br . C Br . O . [OH-]
+C C N C C . C C ( = O ) C
+C C 1 C C = C C ( C 1 N ) C . C I
+C C O C ( = O ) C . [CH2-] [N+] ( = O ) [O-]
+C C C ( C 1 C = C C = C [C+] 1 O C C = C ) O c 2 c c c c c 2 . [F-]
+C [O+] ( C ) [Si] ( C ) ( C ) C . [Br-]
+[Li+] . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [N-] C 2 C 3 C ( O 3 ) C ( C 4 C 2 O C ( O 4 ) ( C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C . C C ( C ) C . c 1 c c 2 c ( c c 1 C Br ) O C O 2
+C C O S ( C ) ( C ) O C ( = N C ) N C . O P ( = O ) ( O ) O
+C C C ( [NH+] ( C ) C C ( = O ) O ) [O-] . C [NH2+] C C ( = O ) [O-]
+C C ( = O ) O C C 1 C ( C = C C ( O 1 ) C = [C+] C [Si-] ( C ) ( C ) ( C ) [O+] = C ( C ) O [Ti-] ( Cl ) ( Cl ) ( Cl ) Cl ) O C ( = O ) C
+c 1 c c c ( c c 1 ) O C C [C+] = O
+C C 1 = C ( C C C 1 = O ) [O-] . C O c 1 c c c c ( c 1 ) C C C C ( = O ) C = C
+C C N ( C C ) C C . C C O . C c 1 c ( s c [n+] 1 C C c 2 c c c ( c c 2 ) C [n+] 3 c s c ( c 3 C ) C C O ) C C O . c 1 c c c ( c c 1 ) C O C C C C = O . c 1 c c c ( c c 1 ) C = C C ( = O ) c 2 c c c c c 2 . c 1 c c c ( c c 1 ) C ( = O ) C = C c 2 c c c s 2 . c 1 c c n c ( c 1 ) C ( = O ) C = C c 2 c c c o 2 . c 1 c c ( c c c 1 C = O ) F . [Br-]
+c 1 c c c ( c ( c 1 ) N ) [Mg] Br . Br
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) N 2 C C ( C 3 C 2 C ( = O ) C ( C C 3 ) Br ) C . C O . C ( # N ) [K]
+C [C+] = C [Si] ( C ) ( C ) C . C O [Sc]
+[BH3-] C # N . C C C C C ( C ( C ) C C C 1 C C C C 1 ) ( [NH+] ( C C ) C ( C C ) C 2 C C C C C 2 ) [O-] . C C C ( C 1 C C C C C 1 ) [NH2+] C C . [Na+]
+[HH] . C C O C ( = O ) C ( = C ( c 1 c c c c c 1 ) c 2 c c c c c 2 ) C ( C ( c 3 c c ( c c ( c 3 ) C ( F ) ( F ) F ) C ( F ) ( F ) F ) [O-] ) C ( = O ) O C . C O . [Na+]
+C C C N . c 1 c c c ( c c 1 ) C ( = O ) C Br
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( C ) C C C C 1 C C C 2 C 1 ( C C C 3 C 2 C C C 4 = C C ( = [N+] 5 C C C C 5 ) C C C 3 4 C ) C . c 1 c c n c c 1 . O
+C C 1 2 C C C ( = O ) C ( C 1 ( C C C 2 = O ) O ) C C c 3 c c c c ( c 3 ) O C . [OH-]
+C C N ( C C ) C C . C C 1 = C ( C ( = [OH+] ) C ( C ( = C 1 Cl ) O ) C ( c 2 c ( c ( c c ( c 2 C = O ) O ) O ) C C = C ( C ) C ) [O-] ) Cl
+C C ( = [OH+] ) C . O S ( = O ) ( = O ) [O-]
+C c 1 n c ( c c ( n 1 ) O ) O . C c 1 n c ( c ( c ( n 1 ) O ) [N+] ( = O ) [O-] ) O . [N+] ( = O ) ( O ) [O-] . O . O S ( = O ) ( = O ) O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C C 1 ( C C C C 2 ( C 1 C C C 2 ( C 3 = C C C ( O 3 ) ( C ) C = C ) O ) C ) C
+C C O C ( = O ) C ( = C ( C ) C ( = O ) C C ( C ( = O ) O C C ) ( [O-] ) O C C ) O
+C C 1 C ( [OH+] 1 ) ( C ) C . O
+C S ( = O ) ( = O ) c 1 c c c ( c c 1 ) c 2 c n c ( c n 2 ) N N = O . O . O S ( = O ) ( = O ) [O-] . [Na+]
+C S ( = O ) ( = O ) c 1 c c c ( c c 1 ) c 2 c c c ( c c 2 ) N = N O . O . O S ( = O ) ( = O ) [O-] . [Na+]
+c 1 c c c ( c c 1 ) O C C ( = O ) Cl . [Al] ( Cl ) ( Cl ) Cl
+C C ( C ( = O ) C ( C ) Br ) Br . [OH-]
+c 1 c c c 2 c c ( c c c 2 c 1 ) C # N . O [S+] ( = O ) = O
+C C O C ( = O ) C C ( O ) ( O ) O C C . [OH3+]
+C C ( = O ) C C C 1 ( C ( = O ) C C C 1 = O ) C . C 1 C C ( N C 1 ) C ( = O ) [O-]
+c 1 c c 2 c ( c c 1 C # N ) C = C [CH+] C 2 S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . c 1 c c ( c ( c ( c 1 C O ) F ) O c 2 c c ( c c ( c 2 ) C ( O ) [OH+] C C O ) C # N ) Br . O
+C N 1 C C C C C 1 . C I
+[C-] # N . C ( = N ) N . [NH4+] . O
+C C 1 = C [Br+] 1 . [Br-]
+C C C C C 1 = C ( C ( = O ) C ( = C ( C 1 = O ) C ) [N-] [N+] # N ) C
+C S ( = O ) C . C ( C = O ) I
+C C ( = O ) Cl . [Al] ( Cl ) ( Cl ) Cl
+C C ( = [OH+] ) O . C N . [Cl-]
+c 1 c c c ( c c 1 ) C = C C ( = O ) c 2 c c c c c 2 . O [O-]
+C C C 1 ( C ( O 1 ) C ) C . C C [O-]
+C C c 1 c ( o c ( c 1 [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) F ) C ) C c 2 c c c c c 2 . c 1 c c [nH+] c c 1
+C C O C ( C = C ) ( O ) Cl
+C c 1 c c c c c 1 . C C ( C C ( = O ) C ) C ( = O ) c 1 c c c c c 1 . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) O
+C c 1 c c 2 c ( c c 1 O C ) C C ( C ( C 2 ) C ) ( N 3 C C C C 3 ) O . C 1 C C [NH2+] C 1
+C S C = [S+] C . O
+[Li] [Cu] ( c 1 c c c c c 1 ) c 2 c c c c c 2 . C N = C C = C
+C C = [N+] ( C ) C . [F-]
+C C [C-] ( [N+] ( = O ) [O-] ) Br . Br Br
+C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( C C C 3 ( C 1 C 5 ) O ) N = N ) O C . [OH-] . [K+]
+[Li] C C C C . [Li] [C+] 1 C ( C C C 1 ( C ) [O-] ) O C . C C C C
+C C ( C ) C [AlH-] ( C C ( C ) C ) [O+] = C ( C = C c 1 c c c c c 1 ) c 2 c c c c c 2
+C C [NH+] ( C C ) C C . C C O . C c 1 c ( s c [n+] 1 C c 2 c c c ( c c 2 ) C C [n+] 3 [c-] s c ( c 3 C ) C C O ) C C O . c 1 c c c ( c c 1 ) C O C C C C = O . c 1 c c c ( c c 1 ) C = C C ( = O ) c 2 c c c c c 2 . c 1 c c n c ( c 1 ) C ( = O ) C = C c 2 c c c o 2 . [Br-]
+C C O C ( = O ) C 1 ( c 2 c c c c c 2 S ( = O ) ( = O ) N 1 ) C ( = C ) C = [N+] ( c 3 c c c c c 3 ) S ( = O ) ( = O ) c 4 c c c ( c c 4 ) C . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( = O ) C C = C ( c 1 c c c ( c c 1 ) S ( = O ) ( = O ) C ) N c 2 c c c ( c c 2 ) F . [OH3+]
+c 1 n c ( c ( s 1 ) C 2 [OH+] C C O 2 ) Cl . C 1 C C O C 1 . C 1 C O C C O 1 . O . [Cl-]
+C C C C C C [C+] ( C [Si] ( C ) ( C ) C ) [Si] ( C ) ( C ) C . C C ( = O ) [O-]
+C C ( C ) O c 1 c c ( c c c 1 N 2 C C N ( C C 2 ) C 3 ( C C C ( C C 3 ) N C ( = O ) O C ( C ) ( C ) C ) O ) F . C C ( = O ) O
+C [O+] = C . [I-]
+c 1 c c c ( c c 1 ) C ( = O ) C = C C [O-] . Cl
+c 1 c c c ( c c 1 ) C [C+] = O . c 1 c c c ( c c 1 ) C C ( = O ) Cl
+C C O C ( = O ) N N C ( = O ) O C C . C C O C ( = O ) N N = C ( O ) O C C . C C ( C ) O [P+] ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . C = C C O c 1 c ( c c c ( c 1 C ( = O ) [O-] ) C O c 2 c c c ( c c 2 ) c 3 c c c ( c c 3 ) C C ( = O ) O C C = C ) C ( F ) ( F ) F
+C C N C ( C ) ( [O-] ) O C ( = O ) C . O S ( = O ) ( = O ) O
+C 1 C O C ( = [NH2+] ) O C 1 . O
+C C ( = O ) C C C ( = O ) c 1 c c ( c c ( c 1 ) C ( = O ) C C = C ( C ) N ) C ( = O ) C C C ( = O ) C . C C ( = O ) O . C ( = O ) [O-] . O
+C [OH2+] . C O C ( C c 1 c c c c ( c 1 ) Br ) ( O ) O . [Cl-]
+c 1 c c c ( c c 1 ) P ( = O ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . c 1 c c c ( c c 1 ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) O C C O c 4 c c c ( c c 4 ) O C C Br . C ( Br ) ( Br ) Br . [Br-]
+C [CH+] O [Fe] ( O S ( = O ) ( = O ) C ( F ) ( F ) F ) O S ( = O ) ( = O ) C ( F ) ( F ) F
+C C ( = O ) C C C ( C ) ( N c 1 c c [nH] n 1 ) [OH2+] . C C ( = O ) [O-]
+C C O C = [NH+] N C ( = O ) c 1 c c c ( c c 1 ) F . C C ( = O ) [O-] . c 1 c 2 c ( c c ( c 1 F ) N 3 C C N C C 3 ) n ( c c ( c 2 = O ) C ( = O ) O ) C 4 C C 4
+C C [O-] . c 1 c c c ( c c 1 ) C C ( = O ) C [N+] ( = O ) [O-]
+C C ( C ) O . C C ( C ) O [Al-] ( [OH+] C 1 C C 2 ( C 3 ( C C 4 C ( C C 3 C 1 = O ) O C ( O 4 ) ( C ) C ) C ) O C C O 2 ) ( O C ( C ) C ) O C ( C ) C
+C C ( = O ) C C C = O . [C-] # N
+C C C C C C C C C ( C 1 C ( = O ) O C ( O C 1 = O ) ( C ) C ) ( [n+] 2 c c c ( c c 2 ) N ( C ) C ) [O-] . C N ( C ) c 1 c c [nH+] c c 1 . [Cl-]
+[B-] ( O C ( C ( C ) C C = C I ) C ( C ) C ( = [O+] [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) [O+] ( C C ) C C ) C ( C ) C ( C ( C ) C 1 C ( C ( O [Si] ( O 1 ) ( C ( C ) C ) C ( C ) C ) C ( C ) C O [Si] ( C ) ( C ) C ( C ) ( C ) C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) ( F ) ( F ) F
+C C O C 1 ( C ( O 1 ) C C c 2 c c c c c 2 ) C ( C ( F ) ( F ) F ) ( F ) F . C [Al] ( C ) C
+[Li] c 1 c c c c c 1 . C C ( = O ) c 1 c c c c c 1
+C C [NH+] ( C C ) C C . C C ( = O ) O C C O c 1 c c c ( c ( c 1 ) O C ) N C ( = O ) C N C ( C C ( C ) ( C ) C ) O . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C C ( C C C = C ( C ) C = O ) C C ( N ( C ) c 1 c c c c c 1 ) O . C [NH2+] c 1 c c c c c 1
+C O N 1 c 2 c c c c c 2 C 3 ( C 1 = O ) C C ( C 4 C C ( = O ) C 3 O C 4 ) N = C = O . c 1 c c c ( c c 1 ) C O
+B 1 ( O C ( C ( O 1 ) C ( = O ) O C ( C ) C ) C ( = O ) O C ( C ) C ) O C ( C O [Si] ( C ( C ) C ) ( C ( C ) C ) C ( C ) C ) C ( C ) C = C . O . [OH-] . [Na+]
+C N ( C ) c 1 c c c c c 1 . c 1 c c c ( c c 1 ) [N+] # N
+C O O . C S C
+[Li-] ( C C C C ) [O+] 1 C C C C 1
+C [O+] = C . C [Si] ( C ) ( C ) C C = C
+C C C ( = O ) O c 1 c c c ( c c 1 Br ) Br . Br Br
+C Br . S
+C I . C 1 C C N C C 1
+C N 1 C 2 C C C C 1 C C ( C 2 ) ( N 3 C C C C 3 ) [OH+] [Ti-] ( Cl ) ( Cl ) ( Cl ) Cl . C 1 C C N C 1
+C C O C 1 ( C C C C 1 [N+] ( C ) ( C ) C ( [O-] ) ( O c 2 c c c c c 2 ) Cl ) C ( = C ) c 3 c c c c c 3
+C C = [O+] [Ti-] ( Cl ) ( Cl ) ( Cl ) Cl . C C ( = C ) O [Si] ( C ) ( C ) C
+C [Si] ( C ) ( C ) C = C = C . [F-]
+C C 1 ( C C C 2 ( C C C C 1 ( C 2 = [OH+] ) Br ) C ( = O ) O C ) O . O S ( = O ) ( = O ) [O-]
+C C 1 ( O C ( C ( O 1 ) C ( C ( O ) [SH+] C ) O C c 2 c c c c c 2 ) C ( C = O ) O C c 3 c c c c c 3 ) C . C S . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+O . O [P+] ( O ) ( O ) Br
+C C O C ( = O ) C C C C C ( C = C C 1 C ( C C ( = O ) C 1 C C C ( = O ) O C C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) [O-] . C O . C O [P+] ( O C ) ( O C ) S c 1 c c c c c 1
+C C 1 ( C C C c 2 c c c c c 2 C 1 = N O ) C . O P ( = O ) ( O ) O P ( = O ) ( O ) O
+C C O C ( C C C ( = O ) C ) ( C # N ) [O-]
+c 1 c c c ( c c 1 ) C C ( = O ) C C ( O ) ( [O-] ) O C ( = O ) c 2 c c c c c 2
+N . [Cu] ( Br ) Br
+C C ( = [O+] C C O ) C 1 C C C 2 C 1 ( C C C 3 C 2 C C = C 4 C 3 ( C C C ( C 4 ) O ) C ) C . c 1 c c n c c 1 . O . [Cl-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) N N C 2 ( C C 3 C ( C C C 4 C 3 ( C C C ( C 4 ( C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) C ) C ( C 2 C ) C ) O . c 1 c c [nH+] c c 1
+C c 1 c c 2 c ( c c 1 O C ) C C ( C ( C 2 ) C ) ( N 3 C C C C 3 ) [OH2+] . C 1 C C N C 1
+C C [O-] . C C ( C C ( = O ) c 1 c c c ( c c 1 ) I ) ( c 2 c c c ( c c 2 ) I ) O
+C 1 = C ( O C ( [CH+] 1 ) Br ) Br . [Br-]
+[Li] C ( C ) C . C = C
+C [C+] ( C ) C . c 1 c c c ( c c 1 ) C C ( C ( = O ) N C c 2 c c c c c 2 ) [NH2+] C ( = O ) [O-] . C ( = O ) ( C ( F ) ( F ) F ) [O-] . [Cl-]
+C C ( = O ) C 1 = C [CH+] C ( O 1 ) S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 = [O+] C ( C C 1 ) ( c 2 c c c c c 2 Br ) O . c 1 c c c c c 1
+C S [OH2+] . [Cl-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) N [NH2+] C 2 ( C C 3 C ( C C C 4 C 3 ( C C C ( C 4 ( C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) C ) C ( C 2 C ) C ) [O-] . c 1 c c [nH+] c c 1
+C O C ( = O ) C 1 ( C C N ( C C 1 ) C C c 2 c c c c c 2 ) N ( c 3 c c c c c 3 ) C ( C = C ) ( [O-] ) Cl
+C C ( = O ) [O-] . C 1 C C [N+] ( = C C C C [N+] ( = O ) [O-] ) C ( C 1 ) C ( = O ) O . O
+C C ( = [O+] C ) C . [I-]
+C C ( C ) O c 1 c c ( c c c 1 N 2 C C N ( C C 2 ) C 3 ( C C C ( C C 3 ) N C ( = O ) O C ( C ) ( C ) C ) [OH2+] ) F . C C ( = O ) [O-]
+[Li+] . C C ( C ) C . C C ( C ) ( C ) [Si] ( C ) ( C ) O C ( C C 1 ( S C C C S 1 ) C C ( C C ( C C 2 ( S C C C S 2 ) C C ( C O C c 3 c c c c c 3 ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) [O-] ) [O-] ) C O C c 4 c c c c c 4 . O
+C C [O-] . C N C ( = O ) C C ( = O ) C c 1 c c c c c 1
+[Li+] . C 1 C C 2 C = C C C 3 ( C 2 ( C 1 ) C C C 3 ) C = O . [AlH3] . [Br-]
+C C ( = C N ( C C c 1 c c c ( c ( c 1 ) O C ) O C ) C ( = O ) C = S ( C ) O ) C ( = O ) O C . C S ( = O ) ( = O ) O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C C ( C C C ( = O ) O C ) c 2 c c c ( c c 2 O C ) C . O
+C C 1 ( C ( C ( C ( O 1 ) ( [O-] ) O C ) C ( = O ) O C ) C ( C ( = O ) O C ) C ( = O ) O C ) C . C ( = O ) ( O ) [O-] . [Cl-]
+C C 1 ( C C O C 1 ( C ) [O-] ) C
+C C O C ( = O ) C C ( C ) ( N C ) O . [OH3+]
+[B-] ( O C C C C ) ( F ) ( F ) F . C C C C O C C 1 C ( C = C 2 C c 3 c c ( c c c 3 [OH+] C 2 O 1 ) C ) O C C C C . C C ( = O ) O
+C C 1 ( C C C C 1 ) C 2 C [Br+] 2 . O
+C C O . C C ( = [OH+] ) O
+C C [O-] . C C ( = O ) N ( C ) C
+C [OH+] C ( N ) O C . [Cl-]
+C C ( = O ) C C ( C ) ( C ) [O-] . [OH3+]
+[B-] ( [O+] ( C ) C ( C ) N ( C ) C ) ( F ) ( F ) F
+C C O C ( C C C ( = O ) N ( C ) C ) ( [NH2+] C ) [O-] . O
+C O C ( = O ) O C . c 1 c c c ( c c 1 ) [Mg] Br
+C C ( = O ) C c 1 c c c c c 1 . [NH2-]
+C C C 1 ( C ( [Br+] 1 ) C ) C . C O
+C C ( C ) ( C ) O C ( = O ) N 1 C C C ( C 1 C ( = O ) O C ) O c 2 c c c ( c c 2 ) C ( C [N+] ( = O ) [O-] ) [O-] . C [OH+] [Na]
+B 1 ( C 2 C C C C 1 C C C 2 ) O . C [Si] ( C ) ( C ) C ( = C = C ) C 1 C C C 2 C C C C C 2 ( O 1 ) [OH+] [Na-] O
+[BH4-] . C C C C [N+] 1 = C ( C C C C 1 ) C
+C [N-] [S+] ( C ) O C
+C C ( C ) ( C ) [Cl+] [Al-] ( Cl ) ( Cl ) Cl
+C C ( C ( = O ) N C 1 C C C C 1 ) [NH2+] C ( = O ) [O-] . C [C+] ( C ) C . C ( = O ) ( C ( F ) ( F ) F ) [O-] . [Cl-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) N ( C ) C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( C = C C 3 C = C 5 ) O [I+] 6 ( c 7 c c c c c 7 C ( = O ) O 6 ) O C ( = O ) C ) O C . C C ( = O ) O . C C ( = O ) [O-]
+C C ( C ) ( C ) O C ( = O ) O C ( [n+] 1 c c c ( c c 1 ) N ( C ) C ) ( [O-] ) O C ( C ) ( C ) C . C = C c 1 c c c c c 1 N
+C C [N+] ( C C ) ( C C ) C C . C C 1 ( C C C C 2 ( C 1 C ( C = C 3 C 2 ( C ( O C 3 ) [O-] ) O ) O [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) F ) C ) C . C C ( C ) ( C ) [Si] ( C ) ( C ) F
+c 1 c c ( c c c 1 C # N ) N 2 C C C ( C C 2 ) ( O ) O C C O . C 1 C C O C 1 . [OH3+] . O S ( = O ) ( = O ) [O-]
+C C C ( C ) [N+] ( = O ) [O-] . [NH2-]
+[Li] [O+] ( C ) C
+c 1 c c n c c 1 . C ( C O ) C [OH+] S ( = O ) ( C ( F ) ( F ) F ) ( [O-] ) O S ( = O ) ( = O ) C ( F ) ( F ) F
+C C C C ( C C ) O . [NaH]
+C C O C ( C ) ( C ) [OH2+]
+C C = N C . O S ( = O ) ( = O ) O
+C C ( C ) C ( = O ) C C ( C ( C ) C 1 C C ( = O ) C 2 C 1 ( C C C 3 C 2 C C C 4 C 3 ( C C C ( C 4 ) O C c 5 c c c c c 5 ) C ) C ) [O-] . O
+C 1 = C [C+] ( C = C C 1 [N+] ( = O ) [O-] ) O . O S ( = O ) ( = O ) [O-]
+C [OH2+] . C O P ( O C ) O C
+C N 1 C C C [OH+] C 1 ( O ) O C
+C C O C C C ( = [OH+] ) O . O S ( = O ) ( = O ) [O-]
+C ( C ( = O ) O [Ca-] ( [OH2+] ) O ) Cl
+C C 1 = C C ( = [OH+] ) C ( C ( = C 1 ) O ) C C = C ( C ) C . O
+C C C C 1 C C C C ( C 1 ) ( C [N+] # N ) O . O . [Cl-]
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 ( [NH2+] N ) [O-] ) O ) C 6 C C C C C 6 . C ( C O C C O ) O . O
+C C O . C C [OH+] C 1 ( C N 1 ) c 2 c c c n c 2 . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . [Cl-]
+C C ( C ) ( [OH2+] ) O C C ( C ) ( C O ) C ( = O ) O C C # C . C O . O . O S ( = O ) ( = O ) [O-]
+C c 1 c c ( n 2 c ( = O ) c c ( n c 2 n 1 ) O ) C . c 1 c c ( c c ( c 1 ) [N+] ( = O ) [O-] ) C = O . C 1 C C N 2 C C C C N = C 2 C 1 . C ( C # N ) C # N
+C C S . C = C C ( = [OH+] ) Cl
+C C C ( [n+] 1 c c c ( c c 1 ) N ( C ) C ) ( [O-] ) O C ( = O ) C . C C N ( C C ) C C . C C ( C ) ( C ) O
+C C O C ( = O ) C 1 C ( = C ( [NH2+] C 1 ( C ) [O-] ) C ) C ( = O ) O C C . C O . N . O
+C 1 = C ( O [CH+] C 1 Br ) C # N . [Br-]
+C 1 = C C ( = C ( C ( = O ) C 1 = C Cl ) Cl ) Cl . O . [OH-] . [OH2+] [Na] . [Cl-]
+C C O C ( = O ) N = N C ( = O ) O C C . C C ( = C ) C ( C C ( = O ) N O C C C C = C ) O . c 1 c c c ( c c 1 ) P ( c 2 c c c c c 2 ) c 3 c c c c c 3
+C C ( Br ) Br
+[C-] # C C ( = O ) c 1 c c c c c 1 . O
+C C ( C 1 ( C C C C 1 ) C ) O . O P ( = O ) ( O ) O
+[C-] # N . c 1 c c c ( c c 1 ) C Br
+C C ( = O ) O C ( = O ) C = C . O S ( = O ) ( = O ) O
+C C O C ( = O ) c 1 c n ( c 2 c c ( c ( c c 2 c 1 = O ) F ) N 3 C C N C C 3 ) C 4 C C 4 . C C ( = O ) O . C C 1 ( c 2 c c c ( c c 2 C ( N 1 O C ) ( C ) C ) C = O ) C . C O
+C [N+] ( = C ) C . [Br-]
+C C [NH+] ( C C ) C C . C C O C ( = O ) C 1 C 2 ( S 1 ) C C C C 3 ( N 2 C ( C O 3 ) c 4 c c c c c 4 ) C . C O P ( O C ) O C . [Br-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C C ( C C C ( = O ) O ) C 1 C C C 2 C 1 ( C C C 3 C 2 C ( C C 4 C 3 ( C C C ( C 4 ) O ) C ) O ) C . C O
+C C [O-] . C C O C ( = O ) C C ( c 1 c c c c c 1 ) O
+N . F [Cu] F
+[B-] ( O C ( = O ) C ) ( F ) ( F ) F . C C 1 = [O+] C 2 C ( O 1 ) C ( C ( C ( O 2 ) C O C ( = O ) C ) O C ( = O ) C ) O C ( = O ) C . c 1 c c c ( c c 1 ) O
+[Li+] . C C C ( = O ) C ( = O ) O C c 1 c c c c c 1 [I-] c 2 c ( c c ( c c 2 C ) C ) C
+[cH-] 1 c c c ( = O ) o 1
+C C c 1 c c c ( c c 1 O ) C ( C ( C C ( = O ) O C ) C ( = O ) O C ) [O-] . C O . C [OH+] [Na]
+[Li+] . C [NH+] ( C ) C ( C # C C C C O C c 1 c c c ( c c 1 ) O C ) O . C N ( C ) P ( = O ) ( N ( C ) C ) N ( C ) C . O P ( = O ) ( [O-] ) [O-]
+C C 1 C C = C C ( C 1 N C ) C . C I
+C C = O . C O P ( = O ) ( [C-] = [N+] = [N-] ) O C
+[B-] ( F ) ( F ) ( F ) F . C C [NH+] ( C ( C ) C ) C ( C ) C . C C O C ( = O ) C ( = O ) C = C c 1 c c c c c 1 . C C ( C ) C 1 C C ( C 2 = N N ( C ( = C ( c 3 c c c 4 c c c c c 4 n 3 ) O ) N 1 2 ) c 5 c ( c ( c ( c ( c 5 F ) F ) F ) F ) F ) F
+c 1 c c ( o c 1 ) C # N . [N+] ( = O ) = O
+C C ( = O ) N c 1 c c c ( c c 1 ) S ( = O ) ( = O ) N = [N+] = [N-] . C O C ( = O ) C C = C c 1 c c c c c 1 . C 1 C C N 2 C C C C N = C 2 C 1
+C C C ( [NH3+] ) ( O C C ) O C C
+C [C+] 1 C = C C ( c 2 c 1 c c c c 2 ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C C 1 2 C C C ( C = C 1 C C C 2 = O ) ( [NH+] 3 C C C C 3 C ( = O ) [O-] ) O . C 1 C C ( N C 1 ) C ( = O ) [O-] . O
+C ( C O ) C ( = [OH+] ) O . O
+C O . c 1 c c ( c c c 1 C 2 ( C C 3 = C ( N 2 ) C C C C 3 ) O ) Cl . N . O
+C 1 = C O C ( [CH+] 1 ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C C ( C ) ( C ( = O ) C 1 C C C c 2 c c c c c 2 C 1 ( O ) O [P+] ( c 3 c c c c c 3 ) ( c 4 c c c c c 4 ) c 5 c c c c c 5 ) [O-]
+C C [O-] . c 1 c c c ( c c 1 ) C C ( = O ) C C # N
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C 2 C C C C C C C C C 2 . C C ( = O ) O
+[Li+] . C C C C C ( c 1 c c c ( c c 1 ) C 2 C C C C C 2 ) [O-] . O
+C C O C C . c 1 c c ( c c c 1 C C ( c 2 c ( c c ( c c 2 O ) O ) O ) ( N ) O ) O . [OH3+] . O S ( = O ) ( = O ) [O-]
+C N C . C [NH+] ( C ) [Si-] ( C ) ( C ) ( C ) Cl
+C C = [O+] [Si-] 1 ( N ( C C N 1 C ) C ) ( C C = C ) Cl
+C [CH+] C . c 1 c c c ( c c 1 ) C Br
+C [NH+] ( C ) c 1 c c c c ( c 1 ) S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C C N ( C C ) C C . C = C C [OH+] C ( C c 1 c c c c c 1 ) ( [O-] ) Cl
+[B-] ( [O+] = C ( C c 1 c c c ( c c 1 ) O ) c 2 c ( c c ( c c 2 O ) O ) O ) ( F ) ( F ) F . C C O C C . C [N+] ( = C Cl ) C . O = P ( Cl ) ( Cl ) Cl
+C C ( = O ) O C ( c 1 c ( c c c c 1 O C ) O ) C ( C ( = O ) O C ( C ) ( [O-] ) O C ( = O ) C ) N C ( = O ) c 2 c c c c c 2 . C ( = O ) ( O ) O [K] . [K+]
+C S ( = [NH2+] ) N
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . c 1 c c c c c 1 . c 1 c c c ( c c 1 ) C ( = O ) C C ( C # N ) C ( = O ) c 2 c c c c c 2
+C C 1 ( C 2 C C C 1 ( [C+] ( C 2 ) C Cl ) O ) C . C 1 C C ( = O ) [N-] C 1 = O
+C C 1 ( C 2 C C C 1 ( C ( = C ) C 2 ) O ) C . C 1 C C ( = O ) N ( C 1 = O ) Cl
+C C ( C ) C C ( C ( = O ) O C c 1 c c c c c 1 ) [NH+] = C ( C ( C ( C ) N C ( = O ) O C C 2 c 3 c c c c c 3 - c 4 c 2 c c c c 4 ) [O-] ) O C ( = O ) C ( C C C N C ( = O ) O C c 5 c c c c c 5 ) N C ( = O ) O C ( C ) ( C ) C
+C C [N+] ( = O ) [O-] . C C [O-]
+C [Si] ( C ) ( C ) C C = C C C C C [CH2+]
+[Li+] . C C [Si] ( C C ) ( C C ) O C ( C C O c 1 c c c ( c c 1 ) [N+] ( = O ) [O-] ) C C 2 C C 3 ( [Si-] ( O 2 ) ( C C ) ( C C ) C C ) S C C C S 3 . C C ( C ) C
+C = C C ( = O ) O . [OH3+]
+C C [NH2+] C ( C C # N ) ( N C ) O . O S ( = O ) ( = O ) [O-]
+C C O C ( = O ) N N ( C ( = O ) O C C ) P ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) O C C ( C ) ( C ) C . C 1 C C ( = O ) C C C 1 C ( = O ) O
+C O C ( = O ) [C+] ( c 1 c c c c c 1 ) [Cu-] O S ( = O ) ( = O ) C ( F ) ( F ) F . c 1 c c c 2 c ( c 1 ) c 3 c c c c c 3 [nH] 2
+C [Si] ( C ) ( C ) C C = C . C [Si] ( C ) ( C ) [O+] = C
+[Li] [Cu] ( c 1 c c c c c 1 ) c 2 c c c c c 2 . C O C ( = O ) C = C
+C C C C C C # C C C ( C C ( C ) C ) C [N+] ( = C ) C c 1 c c c c c 1
+C C = O . [NH2-]
+C C C c 1 c c c c ( c 1 ) C ( C ) ( C ( c 2 c c c ( c c 2 ) C C ( C ) C ) [OH2+] ) O . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+C C O C ( = O ) C 1 C ( = C ( N C 1 ( C ) O ) C ) C ( = O ) O C C . C O . N . O
+C C = S ( c 1 c c c c c 1 ) O C ( = O ) C ( F ) ( F ) F
+C [OH+] C ( c 1 c c c c c 1 ) ( O ) O . O S ( = O ) ( = O ) [O-]
+c 1 c c c ( c c 1 ) C ( = N ) O O
+C C C = C [CH+] C . C C O
+C C ( C N ) O . c 1 c c ( c c c 1 C Cl ) C # N
+C C N ( C C ) C C . C c 1 c ( s c [n+] 1 C c 2 c c c c c 2 ) C C O . C C ( C ) C = O . C C ( C ) C 1 C ( = C ) C ( = O ) C ( = C 1 C C C = C ) O C ( = O ) c 2 c c c c c 2 . C C ( C ) O . C C ( = O ) C = C . C C ( = O ) O C C ( = O ) C = C . C = C C C C C C = O . c 1 c c c ( c c 1 ) C = O . c 1 c c ( s c 1 ) C = O . c 1 c c ( s c 1 ) C ( = O ) C = C c 2 c c c 3 c ( c 2 ) O C O 3 . c 1 c c ( c c c 1 C = O ) F . [Cl-]
+C C ( = O ) O . C C ( = O ) [O-] . C C ( = O ) O [I+] 1 ( c 2 c c c c c 2 C ( = O ) O 1 ) O C C 3 C ( C C N 3 C ( = O ) O C ( C ) ( C ) C ) O c 4 c c c ( c ( c 4 ) C = C N C ( = O ) C 5 C C C N 5 C ( = O ) O C C = C ) O C
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C C c 2 c c c ( c ( c 2 ) C C ( C ) C ) O C . C ( = O ) O
+C 1 C C ( = C C 1 O ) [O-] . O
+C C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( = O ) C C C 3 C 1 C 5 ) O C . C C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( = C C C 3 C 1 C 5 ) [OH+] C ) O C
+C C 1 = C C C ( N 1 ) ( c 2 c c c c c 2 ) [OH2+] . C C ( = O ) [O-] . O
+C C O . C 1 C C O [CH+] C 1
+[B-] ( O C C ) ( F ) ( F ) F . C [Si] ( C ) ( C ) C C # C c 1 c c c c c 1 . C 1 C C ( = O ) [NH+] = C 1
+C N [CH+] O
+C C C ( C C C N C ( = O ) C Cl ) ( C C C 1 ( C c 2 c c c c c 2 [NH2+] 1 ) O ) C = O . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C N ( C ) [Si-] ( C ) ( C ) ( C ) Cl
+C O . C O C ( = [OH+] ) O C
+C C ( = O ) C . N
+[CH2-] C = [NH2+]
+C 1 C O C ( O 1 ) ( O ) [O-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C 2 C 3 C C C 2 C = C 3
+C C = C C ( = O ) c 1 c c c c c 1 . O [O-]
+C O C ( = O ) C = C ( C c 1 c c c c c 1 ) O . [NH2-]
+C C C ( C ) O S ( = O ) ( = O ) c 1 c c c ( c c 1 ) C . [OH-]
+[Li-] ( N ( [Si] ( C ) ( C ) C ) [Si] ( C ) ( C ) C ) [O+] = C 1 C C C C 2 ( C ( C C C 2 = C 1 ) C ( C ) C ) C
+c 1 c c c ( c c 1 ) C ( = O ) C C ( C ( = [OH+] ) c 2 c c c c c 2 ) C ( = O ) c 3 c c c c c 3 . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) [O-]
+C S O . C S O
+[Li-] ( O C = C ) [O+] = C C C
+C C [O-] . C C 1 C C 1 = O
+C C 1 C C ( C ( C = C 1 C O [Si] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) C ( C ) ( C ) C ) ( C ) C C C O [Si] ( C ) ( C ) C ( C ) ( C ) C ) ( C ( O ) S c 4 c c c c c 4 ) O . C C ( = O ) O . [Na+]
+C [OH+] C 1 = C C C 2 C 3 C c 4 c c c ( c 5 c 4 C 2 ( C 1 O 5 ) C C N 3 C C = C ) O C . C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 C C C 4 = O ) C C = C
+C O . [CH+] 1 C ( C ( C ( C ( O 1 ) C O ) O ) O ) O
+C O P ( Br ) ( Br ) Br
+C C O . C C O C ( = O ) C ( C ( c 1 c ( n o c 1 C C c 2 c c c c ( c 2 ) Br ) C ) C ( = C ( C ) N ) C ( = O ) O C C ) C ( = O ) C . [NH4+] . O
+C C 1 2 C C C ( = [OH+] ) C C 1 ( C ( = C = C ) C C 2 ) C . C S ( = O ) ( = O ) [O-]
+C C C ( C ) [O-] . C C ( = O ) O C ( = O ) C
+[HH] . C C O C 1 ( C ( = C ( c 2 c c c c c 2 ) c 3 c c c c c 3 ) C ( C ( O 1 ) c 4 c c ( c c ( c 4 ) C ( F ) ( F ) F ) C ( F ) ( F ) F ) C ( = O ) O C ) [O-] . C O . [Na+]
+C C ( [OH+] C ) O C . O S ( = O ) ( = O ) [O-]
+C C 1 ( C C 2 ( C C C ( = C C 2 ( C = C 1 ) O ) [O-] ) C ) C . C O
+c 1 c ( c c ( c ( c 1 Br ) O ) Br ) C N C ( = C 2 C ( = N C = O ) N ( C ( = O ) N 2 ) C 3 C ( C ( C ( O 3 ) C O ) O ) O ) N . [OH-] . [Br-]
+C c 1 c c 2 = [O+] C ( C ( = c 2 c c 1 O C ) C ) C ( = O ) [O-] . C C ( = O ) [O-] . [Na+]
+C C ( = O ) N c 1 c c c ( c c 1 ) C C ( = O ) O c 2 c c c ( c c 2 ) N C ( = O ) C . [OH-]
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) C 2 = [NH+] C C N = C 2 c 3 c c c c c 3 . O
+C C O C ( = O ) C C ( = [NH+] C ) C . O
+C C [CH+] C . [Br-]
+C C C [NH2+] C ( c 1 c c c c c 1 C ( = O ) O ) ( O ) O
+C C ( N C ) ( [OH2+] ) O . O
+C C O C ( = O ) N [N-] C ( = O ) O C C . c 1 c c c ( c c 1 ) O c 2 c c c c ( c 2 ) C O [P+] ( c 3 c c c c c 3 ) ( c 4 c c c c c 4 ) c 5 c c c c c 5 . C ( C C ( = C ( F ) F ) F ) C C ( = O ) O
+C N C = [SH+]
+C C C ( C ) ( N 1 C C C C 1 ) [O-] . [OH3+]
+C C # N . [OH-]
+C C ( C ( C ) [Si] ( C ) ( C ) C ) O C ( C ( F ) ( F ) F ) ( [O-] ) O C ( = O ) C ( F ) ( F ) F . C ( = O ) ( C ( F ) ( F ) F ) O
+C C ( C ) [N-] C . [AlH3]
+C C O c 1 c c c ( c c 1 ) Br . Br Br
+C C ( C ) [C+] ( C ) C c 1 c c c c c 1 . C C ( C ) ( C ) O
+C C N ( C C ) C C . c 1 c c c ( c c 1 ) S ( = O ) ( = O ) Cl . c 1 c ( c ( c c 2 c 1 O C O 2 ) I ) C C N
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) N [NH+] = C 2 C C 3 C ( C C C 4 C 3 ( C C C ( C 4 ( C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) C ) C ( C 2 C ) C . c 1 c c n c c 1 . O
+C O . C [OH+] C ( c 1 c c c ( c c 1 ) C = C ) ( O ) O . O S ( = O ) ( = O ) [O-]
+C ( C = [OH+] ) O . C ( C = O ) O
+C = O . Cl [Ti] ( Cl ) ( Cl ) Cl
+C C ( = O ) C C O . O S ( = O ) ( = O ) O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . c 1 c c c c c 1 . c 1 c c c 2 c ( c 1 ) c c c c 2 [C+] 3 C C C C 3 . O
+C C c 1 c c c ( c c 1 ) C ( C ( C ) ( c 2 c c c c c 2 ) O ) [OH2+] . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+C C ( C ) c 1 n c ( o n 1 ) N 2 C C C ( C C 2 ) C O S ( = O ) ( = O ) C . C S c 1 c c c ( c c 1 ) c 2 c c c ( c c 2 ) O . C ( = O ) ( [O-] ) O [K] . [K+]
+[Li] C ( Cl ) Cl . B 1 ( O C 2 C C 3 C C ( C 3 ( C ) C ) C 2 ( O 1 ) C ) C = C
+C ( C ( C ( C ( C ( C = O ) O ) O ) O ) [O-] ) O . C ( = O ) ( O ) O . [Na+]
+C C 1 = C ( C C C 1 = O ) [O-] . [OH3+]
+c 1 c c n c c 1 . C ( C C O P ( = O ) ( Cl ) Cl ) C O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 = C C C ( O 1 ) ( c 2 c c c c c 2 Br ) [OH2+] . c 1 c c c c c 1
+C C C 1 C C ( = [O+] [AlH-] ( C C ( C ) C ) C C ( C ) C ) N c 2 c 1 c c c c 2
+C 1 = C O C ( [C+] 1 Br ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C C 1 C C 2 C ( C 2 ( C ) C ) C 3 C C ( C ( C 4 5 C 1 ( C 3 = O ) C = C ( C 4 O C ( = O ) O 5 ) C ) O ) O . C [S+] ( C ) N 1 C ( = O ) C C C 1 = O . [Cl-]
+C C ( = O ) C C C C = C ( C ) [O-]
+C C ( = [N+] 1 C C C C 1 ) C C C 2 ( C ( = O ) C C C C 2 = O ) C . C 1 C C N C 1 . O
+C C C ( C ( C ) C = O ) O . C C [O-]
+C C O C ( = O ) N N ( C ( = O ) O C C ) [P+] ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . c 1 c c c ( c c 1 ) C ( C # N ) O . c 1 c c ( c c c 1 C C ( = O ) [O-] ) N ( = O ) = O
+C c 1 c c c ( c c 1 ) C ( = O ) C ( [Si] ( C ) ( C ) C ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) c 4 c c c c c 4 . C [Si] ( C ) ( C ) [O-]
+C C O . c 1 c c c ( c c 1 ) C 2 C C C C ( = [OH+] ) O 2 . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C C C C O C C C ( = [OH+] ) O C . O S ( = O ) ( = O ) [O-]
+c 1 c c c ( c c 1 ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) Br . c 1 c c ( c c c 1 C O ) [N+] ( = O ) [O-] . C 1 C C ( = O ) [N-] C 1 = O
+C C O C ( = O ) C . C C O C ( = O ) C ( C 1 C = C ( C = C C 1 = O ) O ) C ( = [NH2+] ) C O C . C C ( = O ) [O-]
+C C ( = O ) c 1 c c c 2 c ( c 1 ) C = C [CH+] C 2 [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C O C ( = O ) C C [O-] . [AlH4-]
+C C O C ( = O ) C C C Br . c 1 c c ( c c ( c 1 ) O ) C # N . [NaH]
+C C C C [N+] ( C C C C ) ( C C C C ) C C C C . C C ( C C C 1 C C C C 1 ) N C ( = O ) O C C [Si-] ( C ) ( C ) ( C ) F
+c 1 c c c ( c c 1 ) P ( = O ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . c 1 c c c ( c c 1 ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) Br . c 1 c c ( c c c 1 O C C O ) O C C Br . C ( Br ) ( Br ) Br . [C-] ( Br ) ( Br ) Br
+C C ( C ) C C 1 C C C 2 C 1 ( C C C 3 C 2 C C = C 4 C 3 ( C C C ( = C 4 ) O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) O C ( C ) C ) C ) C . C C ( C ) O
+C N ( C ) C Cl
+C C C 1 C C ( C C C 1 O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) [O+] = C ( C ) C ) C . C C ( C ) [O-]
+c 1 c c c ( c c 1 ) C ( O ) ( [O-] ) O c 2 c c c c c 2
+C C [O-] . C O c 1 c c c ( c c 1 ) C Cl
+C C C C [N+] ( C C C C ) ( C C C C ) C C C C . C C C 1 C = C C = C C ( C ( O 1 ) C C = C C # C [Si] ( C ( C ) C ) ( C ( C ) C ) C ( C ) C ) O [Si-] ( C ) ( C ) ( C ( C ) ( C ) C ) F . [F-]
+[B-] ( O ) ( F ) ( F ) F . C C [SiH] ( C C ) C C . C c 1 c c c 2 c ( c 1 ) C 3 C C C ( C C C 3 4 C 2 = [O+] C C O 4 ) C
+C C ( C C O ) C C O [P+] ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . C ( Br ) ( Br ) Br . [Br-]
+[Li] [O+] = C ( C C C ) O C C C . [AlH4-]
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 = N N ) O ) C 6 C C C C C 6 . O . [OH-] . [K+]
+C C ( = C ) [Mg] Br . C ( = O ) = O
+[B-] ( F ) ( F ) ( F ) F . C C [NH+] ( C C ) C C . C C O C ( = O ) C ( = C 1 N 2 C C C C 2 = N N 1 c 3 c ( c ( c ( c ( c 3 F ) F ) F ) F ) F ) O . c 1 c c c ( c ( c 1 ) C ( = O ) C = C c 2 c c c 3 c ( c 2 ) O C O 3 ) F
+C C O C ( = O ) C 1 = C ( O C ( C 1 ) ( C ) O ) C ( F ) ( F ) F . C c 1 c c c c c 1 . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) C 2 C = C ( [N+] ( = C 2 c 3 c c c o 3 ) C C ( = O ) O ) c 4 c c c c 5 c 4 c c c c 5 . O
+C N ( C ) P ( n 1 c n n n 1 ) ( O C ) O C
+C C ( = O ) C . [cH-] 1 c c c c 1
+C O P ( O C ) ( Br ) Br
+C C ( = O ) [O-] . c 1 c c c 2 c ( c 1 ) [nH] c ( [nH+] 2 ) S ( = O ) C c 3 c c c c n 3
+C C O C ( = O ) C ( C ) O . C C O C ( = O ) N N ( C ( = O ) O C C ) [P+] ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . c 1 c c c ( c c 1 ) C ( = O ) [O-]
+C 1 C ( O 1 ) O . O S ( = O ) ( = O ) O
+C C ( = O ) [O-] . c 1 c c c ( c c 1 ) C O C ( = O ) N 2 C C C ( C C 2 ) C 3 = C C ( C ( = [NH+] 3 ) c 4 c c c ( c c 4 ) F ) c 5 c c n c c 5 . O
+C C C ( = O ) O C ( C ) [O-] . [AlH4-]
+[C-] # C C O . [OH3+]
+C N ( C ) P ( O C ) Cl . [NH4+]
+C C ( = O ) C = C . C 1 C C C ( = C C 1 ) N 2 C C C C 2
+C [P+] ( C ) ( C ) C . C S ( = O ) C [Na]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C 2 C C ( C C 3 = C c 4 c o c c 4 C C 2 3 [O-] ) ( C ) C . C N ( C ) c 1 c c [nH+] c c 1 . c 1 c c [nH+] c c 1 . [Cl-]
+C C C # N . C C ( C ) [N-] C ( C ) C
+C C ( = O ) C . [OH-]
+C O c 1 c c c 2 c ( c 1 ) C 3 ( C ( C 2 C ( = O ) O C ) C C C ( = N 3 ) [OH2+] ) c 4 c c c c c 4 . C S ( = O ) ( = O ) [O-]
+C C C C C C [C+] ( C [Si-] ( C ) ( C ) ( C ) O C ( = O ) C ) [Si] ( C ) ( C ) C
+C [C+] = O . C C ( = O ) c 1 c c c o 1
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C C c 2 c c c ( c c 2 ) [N+] ( = O ) [O-] . C n 1 c ( c c ( = O ) n ( c 1 = O ) C ) C C C N
+C C ( C ) C [AlH-] ( C C ( C ) C ) [O+] = C ( C ) Cl
+C C ( C ) C 1 [C+] ( C = C O 1 ) O C . [F-]
+C C ( [O-] ) [O-] . [AlH3]
+C C C C C C 1 C C ( C C C 1 O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) [O+] = C ( C ) C ) c 2 c c c c c 2 . C C ( C ) [O-]
+C C C C C C 1 C C C ( C ( C 1 ) C ) O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) [O+] = C ( C ) C . C C ( C ) [O-]
+C C ( = O ) [O-] . C C ( = O ) O I 1 ( c 2 c c c c c 2 C ( = O ) O 1 ) ( [OH+] C 3 C O C 4 C ( C 3 N = [N+] = [N-] ) O C ( C 4 O C c 5 c c c ( c c 5 ) O C ) c 6 c n c ( n c 6 O C ) O C ) O C ( = O ) C
+C c 1 c n ( c ( = O ) [nH] c 1 = O ) C 2 C C ( C ( O 2 ) C ) [OH+] P ( N ( C ( C ) C ) C ( C ) C ) ( O C C C # N ) O C 3 C C ( O C 3 C O C ( c 4 c c c c c 4 ) ( c 5 c c c c c 5 ) c 6 c c c c c 6 ) n 7 c c ( c ( = O ) [nH] c 7 = O ) C . c 1 [n-] n n n 1
+C O c 1 c c c ( c c 1 ) C = O . c 1 c c c ( c c 1 ) C 2 C C C C C 2 O C ( = O ) C Cl . [NaH]
+C C ( C ) O C ( C C c 1 c c c c c 1 ) O [Si] ( C ) ( C ) C . C [Si] ( C ) ( C ) C C = C . C [Si] ( C ) ( C ) O S ( = O ) ( = O ) C ( F ) ( F ) F
+C 1 C C C ( C C 1 ) ( C [N+] # N ) [O-]
+C [C+] ( C ) c 1 c c c c c 1 . C ( = O ) ( C ( F ) ( F ) F ) O . O
+C C 1 ( C C C C 1 ) O . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) O
+C O . C O c 1 c c c 2 c ( c 1 O ) C 3 4 C C N ( C ( C 2 ) C 3 C C = C ( [CH+] 4 ) O ) C c 5 c c c c c 5 . C S ( = O ) ( = O ) O . C S ( = O ) ( = O ) [O-]
+B ( F ) ( F ) F . C C ( = C ( C C C 1 C = C C C C 1 C ( = O ) C = C ) C ( = C ) C ) C
+C C ( C ( = O ) O C c 1 c c c c c 1 ) N . c 1 c c c ( c c 1 ) C Cl
+C [C+] ( C ) C N ( C ) C C # C C [Si] ( C ) ( C ) C
+[Li-] ( C ) [P+] ( Cl ) ( Cl ) Cl
+C C N 1 C C C 2 3 C C ( = O ) C ( C C 2 C 1 C c 4 c 3 c ( c ( c c 4 ) O C ) O ) O C . C S ( = O ) ( = O ) O
+C C ( C ( C ) ( C ) c 1 c c c c c 1 ) O . O S ( = O ) ( = O ) O
+C C ( C ( = [O+] [Si] ( C ) ( C ) C ) c 1 c c c c c 1 ) O . c 1 c c ( c c ( c 1 ) Cl ) C ( = O ) [O-]
+C 1 = C [C+] ( C = C C 1 S ( = O ) ( = O ) O ) Br . O S ( = O ) ( = O ) [O-]
+C C 1 ( C C ( C C ( O 1 ) C C ( C ( C O [Si] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) c 4 c c c c c 4 ) N 5 N = N P 5 ( c 6 c c c c c 6 ) ( c 7 c c c c c 7 ) c 8 c c c c c 8 ) O C ) O C c 9 c c c ( c c 9 ) O C ) O C . O
+C C C ( C ) ( C ( C ) C ( = O ) C ) O . C C [O-]
+C C C ( = [N+] 1 C C C C 1 ) C . O
+C ( = N ) N . F [Cu] F
+C O . [PH+] ( I ) ( I ) I
+C [OH+] C 1 C C 2 C 3 C c 4 c c c ( c ( c 4 C 2 ( C C N 3 C c 5 c c c c c 5 ) C = C 1 O ) O ) O C
+C C ( C ) C [AlH] C C ( C ) C . c 1 c c c ( c c 1 ) C = C C ( = O ) c 2 c c c c c 2
+C C ( C ) [N-] C ( C ) C . C [Si] ( C ) ( C ) O C C # C
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C O C ( = O ) N C C C C ( C ( = O ) c 1 c c c c c 1 ) O
+C C ( O ) ( O ) Cl
+C C ( C ) C Br . C = C N 1 C C C C C 1
+C 1 = C ( [CH+] C ( O 1 ) Br ) Br . [Br-]
+C C ( C ) ( C ) [O-] . C N 1 C C C 2 3 c 4 c 5 c c c ( c 4 O C 2 C ( C ( C C 3 C 1 C 5 ) Br ) ( O C ) O C ) O C . C S ( = O ) C . [K+]
+C C C 1 C C C ( C ( C 1 ) C ) O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) [O+] = C ( C ) C . C C ( C ) [O-]
+C C ( = C ) C ( C ( C 1 C ( O 1 ) ( C ) C ) [O-] ) O S ( = O ) ( = O ) C . C C ( C ) ( C ) O
+C C N C ( C ) ( O ) [OH+] C C
+C C ( = O ) O C ( C ) ( [O-] ) O C ( = O ) C N C ( = O ) c 1 c c c c c 1 . C O c 1 c c c c ( c 1 C = O ) O . C ( = O ) ( O ) O [K] . [K+]
+B ( [O+] ( C ) c 1 c c c c c 1 C C C ) ( Br ) Br . [Br-]
+C C 1 C C C C ( = C C 1 C [C+] = C ( C ) [Si] ( C ) ( C ) C ) O [Ti-] ( Cl ) ( Cl ) ( Cl ) Cl
+C = C [C+] 1 C = C C ( C = C 1 ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C [NH2+] C ( O ) ( O C ) O C
+c 1 c c ( c n c 1 ) Cl . [NH2-]
+C O C ( = O ) N . [OH-]
+C C ( C ) C 1 = C C ( [C+] ( C = C 1 ) C ( C ) C ) [N+] ( = O ) [O-] . [N+] ( = O ) ( [O-] ) [O-]
+C C C C ( C ) O . C C C C ( C ) [OH+] C C S C C O C ( C ) C C C . [Cl-]
+C C C # N . C C ( = C ) [Mg] Br
+C C O C = N N C ( = O ) c 1 c c c ( c c 1 ) F . C C ( = O ) O . c 1 c 2 c ( c c ( c 1 F ) N 3 C C N C C 3 ) n ( c c ( c 2 = O ) C ( = O ) O ) C 4 C C 4
+C O C = C c 1 c c c c c 1 . [OH3+]
+C [C-] ( C ( = O ) O C ) C ( = O ) O C
+C C [SH+] C C = C N C . O S ( = O ) ( = O ) [O-]
+C C ( C ) C 1 C = C [C+] ( C = C 1 ) C ( C ) C . O S ( = O ) ( = O ) [O-]
+C C O C 1 ( C C C C 1 N ( C ) C ) C ( = C ) c 2 c c c c c 2 . c 1 c c c ( c c 1 ) O C ( = O ) Cl
+C C [C+] ( C ) C C . O
+C O C ( = O ) C C 1 = C ( C ( C O 1 ) O ) C ( = O ) O C . c 1 c c [nH+] c c 1 . [OH3+] . O . [Cl-]
+C [C+] ( C ) [NH-]
+C C [n+] 1 c ( c ( s c 1 C ( c 2 c c c ( c c 2 ) F ) O ) C C O ) C . C C N ( C C ) C C . C C ( C ) C ( = O ) C ( = C c 1 c c c c c 1 ) C ( = O ) N c 2 c c c c c 2 . [Br-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C N ( c 1 c c ( c c ( c 1 ) C ( F ) ( F ) F ) C ( F ) ( F ) F ) C ( = O ) N ( C ) C 2 C C [NH+] ( C C 2 c 3 c c c ( c c 3 ) F ) C 4 ( C C C ( = O ) C 4 ) O
+[C-] # C C c 1 c c c c c 1 [N+] # N . O [PH2] = O
+C C ( = O ) O . c 1 c c c ( c c 1 ) C 2 = C C C ( N 2 C C ( = O ) O ) ( c 3 c c c o 3 ) O . O
+C C ( = O ) C C = C ( C ) N C c 1 c c c o 1 . c 1 c c ( o c 1 ) C N . O
+C O C ( = O ) C 1 C C C ( C C 1 ) ( O ) [OH+] C C O . O S ( = O ) ( = O ) [O-]
+C N ( C ) C = C C C C C = [S+] c 1 c c c c c 1 . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+[Li+] . [B-] ( c 1 c c c n c 1 Cl ) ( O ) ( O C ( C ) C ) O C ( C ) C . C C ( C ) [O-] . [OH-] . [Na+]
+C C ( = O ) C C C 1 ( C ( = O ) C C C C 1 = O ) C . C 1 C C N C 1
+C C 1 C C = C C ( C 1 N ( C ) C ) C . C I
+C C N ( C C ) C C . c 1 c c c 2 c ( c 1 ) c ( c ( c ( n 2 ) Cl ) [N+] ( = O ) [O-] ) O . O = P ( Cl ) ( Cl ) Cl
+C C [O-] . C C O C ( = O ) C C 1 ( N C ( = S ) N N 1 ) O . [Na+]
+C ( O ) I
+C [NH2+] C C = C . C N ( C C = C ) C ( = O ) C C C C [O-]
+C C ( = O ) C c 1 c c n c c 1 . [CH2-] c 1 c c n c c 1
+C C 1 ( C ( = O ) C 2 C C C c 3 c c c c c 3 C 2 ( O 1 ) [O-] ) C . c 1 c c c ( c c 1 ) P ( = O ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . O
+C C 1 C C C ( C ( = C 1 ) c 2 c c c c c 2 ) C . Br
+C = C C C C O c 1 c c c c c 1 . F
+C C [Si] ( C C ) ( C C ) C = C 1 C C ( C C 1 = C ) ( C ( = O ) O C ) C ( = O ) O C . C ( = O ) ( C ( F ) ( F ) F ) O
+C C 1 = C C C ( [NH+] 1 C C O ) ( C ) O . C C ( = O ) [O-] . O
+C [NH3+] . c 1 c 2 c ( c c ( c 1 [O-] ) O ) [NH2+] C ( C 2 ) C ( = O ) [O-] . O
+C C 1 2 C C C ( C = C 1 C C C C 2 = O ) ( N 3 C C C C 3 ) [OH2+] . C 1 C C N C 1
+C C O . C C 1 ( C [OH+] 1 ) C
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C 1 C C C ( C 1 ) ( [NH+] 2 C C C C 2 ) O
+C [N+] ( C ) ( C ) C C ( C c 1 c c c c c 1 ) ( C # N ) C ( = O ) O C . [I-]
+C C O C ( C ) ( C ) O . [OH3+]
+C C [NH+] ( C C ) C C . C C O . C c 1 c ( s [c-] [n+] 1 C ) C C O . c 1 c c c ( c c 1 ) C = O . c 1 c c ( s c 1 ) C ( = O ) C = C c 2 c c c ( c c 2 ) C # N . [I-]
+C C N ( C ( C ) C ) C ( C ) C . C c 1 c n ( c ( = O ) [nH] c 1 = O ) C 2 C C ( C ( O 2 ) C O C ( c 3 c c c c c 3 ) ( c 4 c c c c c 4 ) c 5 c c c c c 5 ) O . C C ( C ) N ( C ( C ) C ) P ( O C C C # N ) Cl
+C ( C O S ( = O ) ( = O ) C ( F ) ( F ) F ) O . [Cl-]
+C c 1 c c c c ( [nH+] 1 ) C . C c 1 c c c c ( n 1 ) C . C [Si] ( C ) ( C ) O c 1 c c c c 2 c 1 C ( = O ) C C C 2 3 O c 4 c c c c 5 c 4 c ( c c c 5 ) O 3 . C [Si] ( C ) ( C ) O S ( = O ) ( = O ) C ( F ) ( F ) F . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) [O-]
+[Li] [O+] = C ( C C C ) C C C . [BH-] ( C C ) ( C C ) C C
+C [CH+] C . c 1 c c c 2 c ( c 1 ) c c c c 2 S ( = O ) ( = O ) O
+C C ( O ) ( [O-] ) O C ( = [OH+] ) C ( = C c 1 c c c ( c ( c 1 ) O ) O C ) c 2 c c ( c ( c ( c 2 ) O C ) O C ) O C . [OH3+] . [Cl-]
+C C ( = C ) C [Si] ( C ) ( C ) C . C O [Si] ( C ) ( C ) C . C [O+] = C c 1 c c c c c 1 . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) [O-]
+C C ( = O ) C C C ( = O ) c 1 c c ( c c ( c 1 ) C ( = O ) C C C ( C ) ( [NH3+] ) O ) C ( = O ) C C C ( = O ) C . C C ( = O ) [O-] . C ( = O ) [O-]
+[C-] # N . C ( C # N ) C ( [NH+] = C ( N ) N ) O
+[Li] [O+] ( C 1 = C C ( C C C 1 ) ( C ) C ) [Si-] ( C ) ( C ) ( C ) C
+C C C C # C C C ( C ) C [N+] ( = C ) C c 1 c c c c c 1
+C 1 C C C = C C 1 . Cl
+C # N . C ( # N ) C ( C ( = [N-] ) C # N ) N
+C C C ( = O ) C ( C C 1 C C C C C 1 ) ( C ( = O ) [O-] ) N C ( = O ) C C . C C C ( = O ) O C ( = O ) C C . c 1 c c [nH+] c c 1
+C 1 = C C ( [CH+] C ( = C 1 ) S ( = O ) ( = O ) O ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C 1 C O C ( = [OH+] ) O C 1 . N
+C O c 1 c c c 2 c 3 c 1 O C 4 C 3 5 C C N ( C ( C 2 ) C 5 ( C C C 4 = N N ) O ) C C 6 C C 6 . O . [OH-] . [K+]
+C = C [O-] . Br Br
+C C ( C ) ( C C C [OH2+] ) Br . [Br-]
+C 1 = C [C+] ( C ( = C C 1 Br ) Br ) O . [Br-]
+C C C C C ( [CH+] C C C O [Ti-] ( Cl ) ( Cl ) ( Cl ) Cl ) [Si] ( C ) ( C ) C c 1 c c c c c 1
+C C C C [N+] ( C C C C ) ( C C C C ) C C C C . C [Si-] ( C ) ( C ) ( C [C+] = C 1 C C ( C C 1 [O-] ) c 2 c c c c c 2 ) F
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C O C ( = O ) N 1 C C C C ( C 1 ( c 2 c c c c c 2 ) O ) O
+C c 1 c c c c c 1 . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . c 1 c c ( c ( c c 1 F ) C = [O+] C C O ) Br . O
+C C ( = C ) N 1 C C C C 1 . C C ( = O ) C = C
+C [PH+] ( C ) C . O
+c 1 c n c c c 1 O . [OH-]
+C c 1 c c c ( c c 1 ) C = C ( C # N ) C ( = [OH+] ) C C ( C ) ( C ) C . C 1 C C N C C 1
+C C [O-] . C C O C ( = O ) C ( = C ( C ) C ( = O ) C ) O
+B ( [O+] = C ( C ) N ( C ) C C C ) ( F ) F . [F-]
+C C O . C C 1 ( C c 2 c ( c n n 2 c 3 c c c ( c c 3 ) F ) C ( = O ) C 1 ( N c 4 c c ( c c c 4 N ) C ( = O ) c 5 c c c c c 5 ) [OH2+] ) C . c 1 c c c ( c c 1 ) C ( = O ) c 2 c c c ( c ( c 2 ) N ) N . [Cl-]
+C C ( C ) [N-] C ( C ) C . C C ( C ) ( Br ) Br
+C C [n+] 1 c ( c ( s c 1 C ( c 2 c c c c c 2 ) ( C ( C = C ( c 3 c c c ( c c 3 ) O C ) [O-] ) c 4 c c c ( c c 4 ) O C ) O ) C C O ) C . C C [NH+] ( C C ) C C . C C O . [Br-]
+c 1 c c c ( c c 1 ) C ( F ) ( F ) F . [N+] ( = O ) = O
+C [C+] ( C ) C C C C = C = C [Si] ( C ) ( C ) C
+C [N-] [CH+] O C
+C C ( = O ) c 1 c c ( c ( c ( c 1 ) O C ) C ( = O ) c 2 c ( c c c c 2 O C ) C # N ) O C . [OH-] . [Na+] . Br Br
+C C 1 2 C C C ( C = C 1 C C C C 2 = O ) ( [NH+] 3 C C C C 3 ) [O-] . C 1 C C [NH2+] C 1
+C C O C ( = O ) C 1 C ( = C ( N C 1 ( C ) [O-] ) C ) C ( = O ) O C C . C O . [NH4+] . O
+c 1 c c 2 c ( c c 1 [N+] ( = O ) [O-] ) C = C [CH+] C 2 S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C [CH+] C . c 1 c c c 2 c c ( c c c 2 c 1 ) S ( = O ) ( = O ) O
+c 1 c c n c ( c 1 ) O . [OH-]
+C C N ( C C ) C ( C ) ( C ) O . O S ( = O ) ( = O ) O
+C C 1 ( [OH+] C C O 1 ) C
+[B-] ( O C [OH2+] ) ( F ) ( F ) F
+C 1 = C ( O C ( [CH+] 1 ) [N+] ( = O ) [O-] ) C # N . O S ( = O ) ( = O ) [O-]
+c 1 c c c ( c ( c 1 ) N N = O ) [N+] # N . O S ( = O ) ( = O ) O
+C [Si] ( C ) ( C ) [NH2+] [Si] ( C ) ( C ) C . C [Si] ( C ) ( C ) O C ( = O ) C Cl . C [Si] ( C ) ( C ) O P ( C C C C c 1 c c c c c 1 ) [O-] . C [Si] ( C ) ( C ) Cl . [Cl-]
+C C ( = O ) O . [OH3+]
+C C O [C+] 1 C = C C ( C = C 1 ) S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 ( C C = C ( N 1 c 2 c c c ( c c 2 ) F ) c 3 c c c ( c c 3 ) S ( = O ) ( = O ) C ) O . [OH3+]
+C C O . c 1 c c c ( c c 1 ) C ( C C = O ) [O-]
+C C N ( C C ) c 1 c c c 2 c c ( o c 2 c 1 ) C ( = O ) c 3 c c c ( c c 3 ) N 4 C C [NH+] ( C C 4 ) C C = C . C ( = O ) ( [O-] ) [O-] . [K+] . [Br-]
+C C [NH+] ( C C ) C C . C C O . C c 1 c ( s c [n+] 1 C c 2 c c c ( c c 2 ) C C N 3 C ( = C ( S C 3 = C ( c 4 c c c ( c c 4 ) F ) O ) C C O ) C ) C C O . c 1 c c c ( c c 1 ) C ( = O ) C = C c 2 c c c s 2 . [Br-]
+C C O C C 1 ( N c 2 c ( c 3 c c c c c 3 n c 2 N ) N 1 C C ( C ) ( C ) O ) [O-] . [NH4+]
+C ( C O C ( = O ) Cl ) N
+C C ( = O ) O [Si-] ( C ) ( C ) ( C ) [OH+] C . C O
+C C 1 C ( c 2 c ( c c c ( c 2 O 1 ) Br ) O [Si] ( C ( C ) C ) ( C ( C ) C ) C ( C ) C ) ( C ) C ( C [CH+] C [Si-] ( C ) ( C ) ( C ) Cl ) O [Ti] ( Cl ) ( Cl ) Cl
+C C N ( C C ) C C . C C ( = O ) [O-] . C C ( C ) ( C ) [OH+] C ( C ) ( [n+] 1 c c c ( c c 1 ) N ( C ) C ) [O-]
+C C 1 C ( [OH+] 1 ) C C C O
+C c 1 c c c c c 1 . C c 1 c c c ( c c 1 ) C ( = O ) C C C ( = O ) c 2 c c c c c 2 . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O
+C C ( C 1 ( C C C = C 1 ) C ) O S ( = O ) ( = O ) c 2 c c c c c 2 . C C ( C ) ( C ) [O-] . C S ( = O ) C . [K+]
+C C C ( C ) C ( C ( = O ) N C ) N C ( = O ) O C C 1 c 2 c c c c c 2 - c 3 c 1 c c c c 3 . C N ( C ) C = O . C 1 C C N C C 1
+C C C ( = O ) C ( C ) C . [OH-]
+C C ( N O ) O . [NH3+] O
+[Li] N ( C ( C ) C ) C ( C ) C . C O C ( = O ) C = C C C C Br
+C C 1 ( C ( N 2 C ( [S+] 1 O ) C C 2 = O ) C ( = O ) O ) C . [OH-]
+C C O . C C O C ( = C ( C ) C ( I ) I ) [O-] . C ( = O ) = O . [K+]
+C [C+] 1 C = C O C 1 C ( C ) C . [F-]
+C C 1 C C 2 C 3 4 C C C [N+] 5 ( C 3 ( C C C 5 ) C ( [OH+] 2 ) ( C C 4 C 1 O ) [O-] ) O C ( = O ) C ( F ) ( F ) F . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C C C ( C ) O P ( [O-] ) ( Cl ) ( Cl ) Cl
+C 1 = C ( O C ( [CH+] 1 ) [N+] ( = O ) [O-] ) S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C C = [OH+] . N
+[BH2-] ( C 1 C C C C 2 ( C 1 C C C C 2 O S ( = O ) ( = O ) C ) C ) [OH+] [Na]
+C C 1 ( C C C c 2 c 1 c c c c 2 C ( = [N-] ) [OH2+] ) C . O P ( = O ) ( O ) O P ( = O ) ( O ) O
+C c 1 n c ( c ( o 1 ) [O-] ) C ( c 2 c c c c c 2 ) O
+C c 1 c c ( n c ( c 1 ) C ( C ) ( C ) C ) C ( C ) ( C ) C . C O C ( = O ) C 1 c 2 c ( c 3 c c c c c 3 n 2 C ( = O ) O C ) C C N 4 C C C 1 C ( C 4 = O ) [S+] ( C ) O C ( = O ) C ( F ) ( F ) F . C ( = O ) ( C ( F ) ( F ) F ) [O-]
+C [Si] ( C ) ( C ) [O+] = C . [F-]
+C [Si] ( C ) ( C ) C C = C . Cl
+C 1 C ( = O ) O [Ca-] ( [NH+] 1 C C ( = O ) [O-] ) O . [OH2+] [Ca] O
+C ( C ( = O ) [O-] ) [NH2+] C C ( = O ) O [Ca] O . O [Ca] O
+C C 1 C = [NH+] c 2 c 1 c c c c 2 . C C ( = O ) [O-]
+C C N ( C C ) C C . C c 1 c ( c ( [cH-] c ( = O ) c 1 Cl ) O ) Cl . C C ( = C C c 1 c ( c c ( c ( c 1 C = O ) C = O ) O ) O ) C
+C c 1 c c c 2 c ( c 1 ) C ( C C C 2 = N O ) c 3 c c c c c 3 . O P ( = O ) ( O ) O P ( = O ) ( O ) O
+C N ( C ) C ( [OH2+] ) ( O C ) O C
+C # N . c 1 c [nH] c ( = N ) n c 1 N . O
+[Li] [Cu] ( c 1 c c c c c 1 ) c 2 c c c c c 2 . C C ( = O ) O C ( = O ) C = C
+B 1 ( O C ( C ( O 1 ) C ( = O ) O C ( C ) C ) C ( = O ) O C ( C ) C ) O C ( C C = C ) C 2 ( C O C ( O C 2 ) ( C ) C ) C . O . [OH-] . [Na+]
+C C ( C = C ( c 1 c c c c c 1 Cl ) [O-] ) ( c 2 c c c c c 2 Cl ) O
+C C C C C c 1 c c ( c c ( c 1 ) O ) O . C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C C ( = C C O ) C . O
+C C ( = O ) [O-] . C C 1 2 C C C ( = [N+] 3 C C C C 3 C ( = O ) [O-] ) C C 1 ( C C C 2 = O ) O
+C N ( C ) C ( O P ( = O ) ( Cl ) Cl ) Cl . [Cl-]
+C [S-] . C S S C C C S
+C ( C O ) C O . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) O S ( = O ) ( = O ) C ( F ) ( F ) F
+C C 1 C ( = [N+] = [N-] ) [P-] ( = O ) ( O 1 ) ( O C ) O C
+C C 1 ( O C 2 C ( C ( S C 2 O 1 ) C [O+] ( C ) [Na] ) O S ( = O ) ( = O ) C ) C . C S ( = O ) ( = O ) [O-]
+C C ( C ) ( C ) [Si] ( c 1 c c c c c 1 ) ( c 2 c c c c c 2 ) O C C ( [NH2+] C ( C C # N ) C c 3 c [nH] c 4 c 3 c c c c 4 ) [O-] . c 1 c c c 2 c ( c 1 ) c ( c [nH] 2 ) C C ( C C # N ) [NH3+]
+C C ( C C [O-] ) C C Br . c 1 c c c ( c c 1 ) P ( = O ) ( c 2 c c c c c 2 ) c 3 c c c c c 3 . c 1 c c c ( c c 1 ) [P+] ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) Br . C ( Br ) ( Br ) Br
+[BH3-] C # N . c 1 c c c ( c c 1 ) C = [OH+] . [Na+] . [Cl-]
+c 1 c c c c c 1 . C 1 C C ( = O ) C C ( C 1 ) ( N 2 C C O C C 2 ) O . C 1 C O C C N 1
+C C ( = C C C = C ( C ) C ) C . Br
+B ( F ) ( F ) F . C C C C O C C 1 C ( C ( C ( = C O 1 ) C c 2 c c ( c c c 2 O ) C ) O C C C C ) O C C C C . C C ( = O ) O
+c 1 c c 2 c ( c ( c 1 ) S ( = O ) ( = O ) O ) C = C [CH+] C 2 S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C C N ( C C ) C ( = [OH+] ) C = C . O
+c 1 c c 2 c ( c c 1 Br ) C C C C 2 ( N 3 C C O C C 3 ) O [Ti-] ( Cl ) ( Cl ) ( Cl ) Cl . C 1 C O C C [NH2+] 1
+C C C ( C ) ( c 1 c c c c c 1 ) C ( C ) ( C C ) [O-] . [OH3+]
+c 1 c c c ( c c 1 ) N . N # [O+]
+c 1 c c c ( c c 1 ) C N 2 C ( = [OH+] ) c 3 c c c c c 3 C 2 ( O ) O . O
+C O C ( c 1 c c c c c 1 ) ( [NH3+] ) O
+C [P+] ( [Mg] I ) ( Cl ) Cl
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( = O ) C . C C ( C ) ( C O ) C [O+] = C 1 C C 2 C C ( C C 2 C 1 ) O C . O
+C C ( C ) C C ( C ( = O ) N C C ( = O ) N C ( C ) C ( = O ) O ) N C ( = [OH+] ) O C ( C ) ( C ) C . C ( = O ) ( C ( F ) ( F ) F ) [O-] . [Cl-]
+C C 1 C ( O 1 ) C ( C ) ( C ) [O-] . O . [OH2+] [Na]
+C N ( C ) C ( = O ) C C # N . C [O-]
+[B-] 1 ( O C ( C ( = O ) O 1 ) C ( C ( = O ) O ) O C ( = O ) c 2 c ( c c c c 2 O C ( C ) C ) O C ( C ) C ) ( c 3 c c ( c c ( c 3 ) C ( F ) ( F ) F ) C ( F ) ( F ) F ) O C ( C [C+] ( C C ( C ) C C 4 C C = C C ( O 4 ) C = C ) C [Si] ( C ) ( C ) C ) C = C C C ( C ( C = C C 5 C C ( = C C O 5 ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C ) O [Si] ( C ) ( C ) C ( C ) ( C ) C . C C C # N . C C C ( = O ) O
+C C = O . C C # [C-]
+C [NH+] ( C ) c 1 c c ( c c c 1 Br ) S ( = O ) ( = O ) O . O S ( = O ) ( = O ) [O-]
+C [Si] ( C ) ( C ) O C C = C C [O-] . [F-]
+[Li-] ( [NH+] ( [Si] ( C ) ( C ) C ) [Si] ( C ) ( C ) C ) O C 1 = C C C C 2 ( C ( C C C 2 = C 1 ) C ( C ) C ) C . C [N+] ( = C ) C . [I-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . C c 1 c ( c 2 c ( c ( c 1 O ) C ) C C C ( O 2 ) ( C ) C ( = O ) O ) C . C O
+C C 1 ( C C 2 3 C C C ( [C+] 2 O [Si] ( C ) ( C ) C ) C C C C 3 O 1 ) C . C ( F ) ( F ) ( F ) S ( = O ) ( = O ) [O-]
+C C N ( C ( C ) C ) C ( C ) C . C C 1 C C 2 C ( C 1 O C c 3 c c c c c 3 ) C C 4 ( C 2 ( C 5 C = C C ( C 5 C C 4 O ) ( C ) C ) O ) C . C S ( = O ) ( = O ) Cl
+C C ( = O ) O C ( C C C = O ) ( [O-] ) O C
+C [P+] ( C ) ( C ) [Mg] Cl
+C C ( C ) [NH2+] c 1 c c c c c 1 . O S ( = O ) ( = O ) [O-]
+C n 1 c ( c n 2 c c c c 2 c 1 = O ) C C C [NH2+] C 3 ( c 4 c c c c c 4 C ( = O ) N N 3 ) [O-] . N N . O . [Cl-] . [K+]
+C C N ( C C ) C C . C C ( C ) ( C ) S ( [NH+] 1 C C C C C 1 ) ( [O-] ) Cl
+[B-] ( O C ( C ) ( c 1 c c c c ( c 1 ) C # N ) O C C O ) ( F ) ( F ) F . C C O C C . C ( C O ) [OH2+]
+C C [NH2+] C ( C ) N ( C ) C
+C C 1 C C 2 C ( C 2 ( C ) C ) C 3 C C ( = C C 4 C 1 ( C 3 = O ) C C ( = C ) C 4 O I 5 ( c 6 c c c c c 6 C ( = O ) O 5 ) ( O C ( = O ) C ) O C ( = O ) C ) C O C c 7 c c c ( c c 7 ) O C . C C ( = O ) O
+C N ( C ) [S+] ( C ) O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C 1 2 C C C ( C ( C 1 C C = C ) ( C = C 2 ) C ) ( O ) [OH+] C
+B ( C C C C ) ( [OH+] C C C C ) O C ( c 1 c c c c c 1 ) C ( C ) C ( = O ) N 2 C ( C O C 2 = O ) C c 3 c c c c c 3 . [OH-] . O O
+C # C C 1 ( C C C 2 C 1 O 2 ) O . c 1 c c c ( c c 1 ) C ( C ( F ) ( F ) F ) ( C ( F ) ( F ) F ) O S ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) O C ( c 4 c c c c c 4 ) ( C ( F ) ( F ) F ) C ( F ) ( F ) F
+C C ( = [Br+] ) C . [Cl-]
+C C ( = O ) C C C ( = O ) c 1 c c ( c c ( c 1 ) C ( = O ) C C C ( = O ) C ) C ( = O ) C C C ( = O ) C . C C ( = O ) O . C ( = O ) [O-] . N
+C O c 1 c c c 2 c ( c 1 O ) C 3 4 C C N ( C ( C 2 ) C 3 C C ( C ( = O ) C 4 ) O C ) C C = C . C S ( = O ) ( = O ) O
+C C = C C = C C . O S ( = O ) ( = O ) O
+C O . [C-] # C C O
+[Li] [OH+] N = C C . [AlH4-]
+C O . c 1 c c ( c c ( c 1 ) Br ) C 2 ( C C C ( = [O+] 2 ) c 3 c c c ( c c 3 ) Br ) O . [Cl-]
+B . C C C C ( C C ( = O ) O C ( C ) ( C ) C ) C = O . C C [O-] . C ( = O ) = O . [Na+]
+C C N C ( C ) ( O ) O C ( = O ) C C C = O
+C C 1 ( C C C C C 1 ) [OH2+] . O . [Cl-]
+C C C ( O ) O . [OH3+]
+C C N 1 C C C 2 3 [CH+] C ( = C C C 2 C 1 C c 4 c 3 c ( c ( c c 4 ) O C ) O ) O . C O . C S ( = O ) ( = O ) O . C S ( = O ) ( = O ) [O-]
+C N C ( O ) ( [OH+] C ) O C
+C C 1 2 C C C ( = [N+] 3 C C C C 3 C ( = O ) [O-] ) C C 1 ( C C C 2 = O ) O . C 1 C C ( N C 1 ) C ( = O ) [O-] . O
+C C 1 ( C C C ( = O ) C 1 ) O . O S ( = O ) ( = O ) O
+C S ( = [OH+] ) [O-]
+C S I . O
+C C 1 = C C ( = [OH+] ) C C ( C C ( C 1 ) O ) ( C ) C . C ( = O ) ( C ( = O ) [O-] ) O
+C C O . c 1 c c c ( c c 1 ) [C+] ( c 2 c c c c c 2 ) c 3 c c c c c 3 . c 1 c c ( c c c 1 C = C = C [OH2+] ) O C C C C c 2 c [nH] c n 2 . O
+C [CH+] C . c 1 c c c 2 c c c c c 2 c 1
+C [CH+] C [Si-] ( C ) ( C ) ( C ) F
+C c 1 c c c ( [nH] 1 ) c 2 c c ( c c ( c 2 ) C 3 ( C C = C ( N 3 ) C ) [OH2+] ) C ( = O ) C C C ( = O ) C . C C ( = O ) [O-] . C ( = O ) [O-] . O
+c 1 c c c ( c ( c 1 ) C O S ( = O ) ( = O ) C ( F ) ( F ) F ) C = O . [AlH4-]
+C C = [C+] C . [Br-]
+C C [OH2+] . C C 1 ( C C C ( = O ) C C 1 = O ) C
+C C C ( C C ) O P ( [O-] ) ( Cl ) ( Cl ) Cl
+C C O C ( = O ) C 1 ( C ( C C C ( C 1 C C ( = O ) C ) ( C # N ) C ( N ) ( O ) O C C ) C ) C ( = O ) O C C . [OH3+] . [Cl-]
+C C C C C ( = O ) C 1 C C C 2 C 1 ( C C C 3 C 2 C C C 4 C 3 ( C C C ( C 4 ) O P ( C C C C ) ( C C C C ) ( C C C C ) S c 5 c c c ( c c 5 ) Cl ) C ) C . C 1 C C ( = O ) N C 1 = O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C ( C ) C C [OH+] S ( = O ) ( C ( F ) ( F ) F ) ( [O-] ) O S ( = O ) ( = O ) C ( F ) ( F ) F . c 1 c c n c c 1
+C C 1 C C C C [C+] 1 C . O
+C N ( C ) C ( = O ) C C C ( = O ) C ( C C ( = O ) N ( C ) C ) C ( = O ) O C . C [O-]
+c 1 c c c ( c c 1 ) P ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) ( O C C c 4 c [nH] c 5 c 4 c c c c 5 ) Br . C ( Br ) ( Br ) Br
+C c 1 c ( c ( [nH] c 1 C ( O ) O C ) C ) C C C ( = O ) O C . C O . C ( = O ) ( C ( F ) ( F ) F ) O
+C C ( = N O ) C . C [N+] ( = C O c 1 n c ( n c ( n 1 ) Cl ) Cl ) C . [Cl-]
+[B-] ( F ) ( F ) ( F ) F . C C = C C ( = C 1 N ( N = C 2 N 1 C 3 c 4 c c c c c 4 C C 3 O C 2 ) c 5 c ( c ( c ( c ( c 5 F ) F ) F ) F ) F ) O . c 1 c c c ( c c 1 ) C ( = O ) C ( = C c 2 c c c ( c c 2 ) Br ) C ( = O ) c 3 c c c c c 3 . C 1 C C C 2 = [NH+] C C C N 2 C C 1
+C C N ( C C ) C C . C C [Si] ( C C ) ( C C ) O S ( = O ) ( = O ) C ( F ) ( F ) F . C C 1 C C C 2 C 1 3 C C C ( = C ) C ( C 3 ) C ( = O ) C 2
+C C N C ( = [OH+] ) C C C ( = O ) C . O S ( = O ) ( = O ) [O-]
+C C C C C C ( C C ( C ) C ) O . [NaH]
+C [NH+] ( C ) P ( n 1 c n n n 1 ) ( O C ) O C
+C C ( C ) C C ( = O ) O C . [OH-]
+C N ( C ) [CH+] [O-]
+C C ( C ) O . C C ( C ) O [Al] ( O C 1 C C 2 3 c 4 c c ( c c c 4 C C N 2 C ( = O ) C = C 3 C = C 1 ) O C ) O C ( C ) C . C C ( = O ) C . [OH3+] . O
+C C ( = [O+] C ) C . C O [Si] ( C ) ( C ) C
+C C O . C = C C ( = [OH+] ) N
+C C C 1 ( c 2 c c - 3 n ( c ( = O ) c 2 C O C 1 = O ) C c 4 c 3 n c 5 c c c c c 5 c 4 ) O . C C ( C ) [NH+] = C = N C ( C ) C . C C ( C ) ( C ) O C ( = O ) N C C ( = O ) O . C C ( C ) ( C ) O C ( = O ) N C C ( = O ) [O-] . C N ( C ) c 1 c c n c c 1
+C C ( C # N ) C # N . [NaH]
+C C C ( C ) [C+] ( C ) C C . [Br-]
+C = C C ( = [OH+] ) N . O
+C [CH+] C . C O c 1 c c c c 2 c 1 c c c c 2
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O C . C 1 C C N C C 1
+[Li] c 1 c c c ( c c 1 ) C ( = O ) O C ( C ) ( C ) C . C C C C Br . c 1 c c c ( c c 1 ) C ( = O ) c 2 c c c c c 2
+[Li] C 1 ( S C C C S 1 ) [Si] ( C ) ( C ) C . C C 1 ( C C C ( = O ) C C 1 ) c 2 c c c c c 2
+B ( F ) ( F ) F . C C O C C . C C 1 C C C ( O C 1 C C = O ) C C O C c 2 c c c c c 2 . C C ( C ) [Si] ( C ( C ) C ) ( C ( C ) C ) O C C C ( C C ( = C ) C [Si] ( C ) ( C ) C ) O C = C
+C C C C C C C 1 C C C ( C ( = O ) O 1 ) O P ( c 2 c c c c c 2 ) ( c 3 c c c c c 3 ) ( c 4 c c c c c 4 ) N ( C ( = O ) O C C ) N C ( = O ) O C C . c 1 c c ( c c c 1 C Br ) C ( = O ) O
+C C [NH2+] C ( C ) [O-] . O
+[Li] [Cu] ( C ) C . C # C C C C 1 = C C C C 1 = O
+C [Si] ( C ) ( C ) Br . C = O
+C C C 1 C C ( C C C 1 O [Al-] ( O C ( C ) C ) ( O C ( C ) C ) [O+] = C ( C ) C ) C 2 C C C C C 2 . C C ( C ) [O-]
+C 1 = C ( [CH+] C ( O 1 ) [N+] ( = O ) [O-] ) [N+] ( = O ) [O-] . O S ( = O ) ( = O ) [O-]
+C C C 1 C = C C ( C ( C 1 C ( = O ) N N ) C C C C # N ) [O-] . [NH3+] N
+C N 1 C C C O C 1 = O . [Cl-]
+C C 1 ( C C C C 1 Br ) Br . [NH2-]
+C [Si] ( C ) ( C ) C C = C . C = [OH+]
+C S ( = [NH2+] ) O
+c 1 c c c 2 c ( c 1 ) C ( C ( O 2 ) C ( = O ) O ) Br . [OH-] . [Br-]
+C ( C = C O ) Br . Br
+C C ( = C C C C ( = C C C C ( = C C [OH2+] ) C ) C ) C
+C C ( C C C ( = O ) C C c 1 c c c c c 1 ) ( N ) [O-] . C O . [NH4+]
+C [Si-] 1 ( C O 1 ) ( C ) C
+C C O C ( C ) ( O ) O . [OH3+]
+C C c 1 c c c ( c c 1 ) C ( C ( C ) ( c 2 c c c c ( c 2 ) C C ) O ) [OH2+] . c 1 c c ( c c c 1 C ( F ) ( F ) F ) S ( = O ) ( = O ) [O-]
+C C ( = [O+] C ) O C . C N . [Cl-]
+C C ( = O ) C ( c 1 c c c c c 1 ) C ( C ) ( C c 2 c c c c c 2 ) O . [OH-]
+C C C ( C = C C ) [O-] . O
+C C ( C ) C C ( C C ( C ) C ) O . [NaH]
+C C 1 C ( C ( C O 1 ) [O-] ) O P ( = O ) ( O ) O C C 2 C C C O 2
+C S [OH2+] . C S [O-]
+c 1 c c c ( c c 1 ) S ( = O ) ( = O ) O . [N+] ( = O ) = O
+C S ( C ) ( [OH2+] ) S c 1 c c c c c 1 . [C-] # N
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( C ) ( C O ) C O . C O c 1 c c c ( c c 1 Br ) C = O . c 1 c c [nH+] c c 1
+C [N+] 1 = C C C 2 C C ( C 3 ( C 2 C 1 ) C O C ( = O ) N 3 ) O C O C . c 1 c c n c c 1
+C C C C C C C C C O S ( = O ) ( = O ) C ( F ) ( F ) F . c 1 c c n c c 1
+C C ( = O ) [O-] . c 1 c c ( c c ( c 1 ) [NH2+] C 2 ( c 3 c ( c c c c 3 N C 2 = O ) C ( F ) ( F ) F ) O ) C ( F ) ( F ) F
+C 1 C N C ( = O ) O C 1 . [Cl-]
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . C C ( = O ) C . C C 1 ( C C C ( = [OH+] ) C C 1 ) O . c 1 c c n c c 1 . C ( C O ) O . O
+C c 1 c c c ( c c 1 ) S ( = O ) ( = O ) [O-] . c 1 c c c c c 1 . c 1 c c c ( c c 1 ) C [OH2+] . c 1 c c c ( c c 1 ) C O C ( C 2 C C ( C [NH2+] 2 ) O ) ( O ) O . O S ( = O ) ( = O ) [O-]
+C C N C ( = [OH+] ) C . O S ( = O ) ( = O ) [O-]
+C ( C [OH2+] ) C = O . O S ( = O ) ( = O ) [O-]
+C ( = [NH2+] ) [O-]
+C C C ( = O ) C C . C [NH2+] C
+C C ( C C = O ) [O-] . O
+C c 1 c c c ( c c 1 ) C = [N+] 2 C C C C C 2 . C C ( C ) ( C ) C C ( = C C # N ) O . C 1 C C [NH2+] C C 1
+C C O . C C ( C ) O [Na]
+C C C ( C # N ) C ( = [N-] ) O [P+] ( Cl ) ( Cl ) Cl . Cl

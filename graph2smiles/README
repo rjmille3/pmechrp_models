@@ -1,0 +1,20 @@
+
+This folder contains the codes used for training the graph2smiles model. The data splits and model checkpoint files can be found here: https://deeprxn.ics.uci.edu/pmechdb/download
+
+We recommend using the same environment as recommended in the official respository: https://github.com/coleygroup/Graph2SMILES
+
+bash -i scripts/setup.sh
+conda activate graph2smiles
+
+
+To train pretrained graph2smiles models on the PMechDB dataset, the checkpoint vocabulary will be misaligned with the new vocabulary. We introduce a modified training script "train_vocab_adjusted.py".
+
+This script is functionally identical to train.py, but it adjusts the decoder and output layers of the loaded checkpoint model to ensure compatibility with the PMechRP vocab.
+
+Run the training using "scripts/train_g2s_pmechrp.sh"
+
+The dataset and checkpoint paths will need to be adjusted accordingly in the script.
+
+Generate predictions using "scripts/predict.sh"
+
+If there are new datasets which you would like to preprocess, you can preprocess them using "scripts/preprocess.sh". The PMechRP data splits provided are already preprocessed, so this step is not necessary.
